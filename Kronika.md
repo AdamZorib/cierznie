@@ -54,7 +54,7 @@ Początek umowy między zamkiem i wsią. [11](https://polona.pl/preview/8a39be1
 
 ### Cena syna
 
-Chłop nie mógł wtedy odejść ze wsi bez zgody pana. W listopadzie 1721 roku Ertman Zegenhagen zapłacił 40 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), żeby jego syn był wolny. Za następne 60 od razu kupił mu puste gospodarstwo w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Syn mógł tam warzyć piwo na wesela i chrzciny. Sprzedawać go nie mógł. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+W osiemnastym wieku chłop nie mógł odejść ze wsi bez zgody pana. W listopadzie 1721 roku Ertman Zegenhagen zapłacił 40 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar), żeby jego syn był wolny. Za następne 60 od razu kupił mu puste gospodarstwo w [Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Syn mógł tam warzyć piwo na wesela i chrzciny. Sprzedawać go nie mógł. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Skarga na piasek
 
