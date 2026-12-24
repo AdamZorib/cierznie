@@ -142,7 +142,7 @@ Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Cz
 
 ### Rybie głowy pod stołem
 
-W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś Skowarnkach, uczył wtedy Robert Krause. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
+W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
 
@@ -407,7 +407,7 @@ W 1521 roku mieszkańcy Lędyczka mełli w tutejszym młynie. [6](https://pol
 
 W 1945 roku gazeta wymieniła je razem z Cierzniami. [38](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Ma [własną kronikę](https://adamzorib.github.io/barkowo/).
 
-**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Cierzniach z mapy
 
