@@ -58,7 +58,7 @@ Chłop nie mógł wtedy odejść ze wsi bez zgody pana. W listopadzie 1721 rok
 
 ### Skarga na piasek
 
-Krystian Gohr, Michał Dalke, Jan Panknin i Andrzej Cegenhagen mieli pola na piasku, daleko od domów, przy drodze do [Uniechowa](https://adamzorib.github.io/uniechow/). Sąsiedzi mieli dobrą ziemię zaraz za domem. Cała czwórka poskarżyła się księżnej. Urzędnik przyjechał, obejrzał pola i przyznał, że dzieje im się „oczywista krzywda”. Trudno tam było nawet dowieźć nawóz. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Krystian Gohr, Michał Dalke, Jan Panknin i Andrzej Cegenhagen mieli pola na piasku, daleko od domów, przy drodze do [Uniechowa](https://adamzorib.github.io/uniechow/). Sąsiedzi mieli dobrą ziemię zaraz za domem. Cała czwórka poskarżyła się księżnej, która trzymała starostwo. Urzędnik przyjechał, obejrzał pola i przyznał, że dzieje im się „oczywista krzywda”. Trudno tam było nawet dowieźć nawóz. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 10 lutego 1764 roku podzielił dobrą ziemię na nowo, między szesnastu gospodarzy. Każdy dostał pas szeroki na sześć albo osiem prętów. Resztę mieli podzielić sołtys i radni, „przy obecności całej gromady”. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -355,7 +355,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o tej nazwie było bardzo dużo, między innymi pod Sztumem i Ostródą. Zawsze sprawdzaj powiat. W starych dokumentach są też zapisy Petirswald, Peterswolth i Pettersswaldt.
 
-W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
+W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Urząd stanu cywilnego był na miejscu. Spis podaje tu też parafię katolicką, choć kościół był filią Uniechowa. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
