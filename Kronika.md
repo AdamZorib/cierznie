@@ -26,7 +26,7 @@ Skąd ta niepewna data? Zamek prowadził księgę z odpisami przywilejów. Mły
 
 ### Świadkowie spalonego dokumentu
 
-Dokumenty młyna spłonęły w czasie wojny. 25 listopada 1521 roku młynarz Clausch Golnik przyszedł do starosty Jana Zaremby. Nie był sam. Przyprowadził starych, uczciwych ludzi, którzy pamiętali, co w dokumentach było. Starosta uwierzył i wystawił nowy. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Dokumenty młyna spłonęły w czasie wojny. 25 listopada 1521 roku młynarz Clausch Golnik przyszedł do starosty Jana Zaremby. Nie był sam. Przyprowadził starych, uczciwych ludzi, którzy potwierdzili jego słowa. Starosta uwierzył i wystawił nowy dokument. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Przywilej dla młynarza Golnika](assets/mlynarz1521.webp)
 
@@ -141,6 +141,8 @@ Wiadomość o pożarze w gazecie z Grudziądza. [32](https://archive.org/deta
 Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Człuchowa, akurat tu dojechali. Zobaczyli dziecko, które wybiegło z jednego płonącego domu i wbiegło do drugiego. Skoczyli za nim, ale żar ich zawrócił. Düran pobiegł do sąsiedniego domu po chustę i wodę. Haase wykorzystał kierunek wiatru, wszedł jeszcze raz i wyniósł dziecko. Zmarło po dwóch godzinach. On sam leżał ciężko poparzony. Düran ugasił jeszcze jeden dom kilkoma wiadrami wody i wyprowadził konia ze stajni. Zaraz potem budynek się zawalił. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
 
 ### Rybie głowy pod stołem
+
+W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś Skowarnkach, uczył wtedy Robert Krause. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
 
@@ -306,11 +308,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 761 | 92 domy. 663 ewangelików, 85 katolików, 13 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 679 | 93 domy. 596 ewangelików, 78 katolików, 5 Żydów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 643 | 100 domów. 567 ewangelików, 70 katolików, 4 Żydów. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 642 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 632 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 642 | Spis powszechny. Cała gmina. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 632 | Spis powszechny. Cała gmina. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 132 rodziny | 88 polskich i 44 ukraińskie. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
-| 2002 | 234 | Spis powszechny. [74](https://www.polskawliczbach.pl/wies_Cierznie) |
+| 2002 | 234 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Cierznie) |
 | 2021 | 190 | Wieś. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) |
 
 ### Imiona i nazwiska
@@ -355,7 +357,7 @@ W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o te
 
 W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -677,13 +679,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 72. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 70 „Peterswalde”: 729 osób, 90 domów, 416 urodzonych na miejscu; w 1867 roku 754 osoby. — Odczyt ze skanu · XII 2026
 
-73. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+73. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
+   S. 84, nr 32: szkoła ewangelicka, 2 klasy, 2 nauczycieli, 130 uczniów; Bodo Wedell i Eugen Schmeling. Nr 38, Schönwerder: Robert Krause, ur. 3 VI 1862. — Odczyt ze skanu · XII 2026
+
+74. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Peterswalde: 1925: 642, 1933: 632, 1939: 611. — Sprawdzono ze źródłem · XII 2026
 
-74. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Cierznie) · PL  
+75. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Cierznie) · PL  
    Mieszkańcy w spisach powszechnych: 234 w 2002 roku i 190 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
