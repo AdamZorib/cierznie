@@ -18,7 +18,7 @@ Piotrowi wolno było też łowić ryby w jeziorze Gadzin, ale tylko małą siec
 
 ### Pisarzowi zabrakło miejsca
 
-Między 1413 a 1415 rokiem komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał i musiał utuczyć dla zamku dwa wieprze. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, Rozwory i Prusinowo. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Między 1413 a 1415 rokiem komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał i musiał utuczyć dla zamku dwa wieprze. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, [Rozwory](https://adamzorib.github.io/rozwory/) i [Prusinowo](https://adamzorib.github.io/prusinowo/). [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Skąd ta niepewna data? Zamek prowadził księgę z odpisami przywilejów. Młynarz dostał nowy, więc pisarz zeskrobał stary i w jego miejsce wpisał nowy. Nie zmieścił się. Tekst urywa się w połowie listy świadków, na słowach „her Petir”, pan Piotr. Data byłaby niżej. Wydawca obliczył, że to lata 1413–1415. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -106,7 +106,7 @@ August Moritz Reuter trzymał w Cierzniach konie pocztowe. W 1849 roku zosta�
 
 ### Wieś rośnie
 
-W 1868 roku były tu 81 domy, 678 mieszkańców, szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) To ponad dwa razy więcej niż w 1823 roku. Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
+W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
 
 ## 1871–1945 · Ludzie, o których pisały gazety
 
@@ -299,7 +299,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 290 | 275 we wsi, 7 w młynie, 8 w leśniczówce. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) |
-| 1868 | 678 | Sama wieś, 81 domów. 601 ewangelików, 77 katolików. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| przed 1867 | 678 | Sama wieś, 81 domów. 601 ewangelików, 77 katolików. Druk z 1868 roku. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| 1867 | 754 | Spis powszechny. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 729 | 90 domów. 652 ewangelików, 69 katolików, 8 Żydów. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 709 | 91 domów. 636 ewangelików, 62 katolików, 11 Żydów. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 761 | 92 domy. 663 ewangelików, 85 katolików, 13 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 679 | 93 domy. 596 ewangelików, 78 katolików, 5 Żydów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -348,9 +350,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o tej nazwie było bardzo dużo, między innymi pod Sztumem i Ostródą. Zawsze sprawdzaj powiat. W starych dokumentach są też zapisy Petirswald, Peterswolth i Pettersswaldt.
 
-W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
+W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [73](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -400,7 +402,7 @@ W 1521 roku mieszkańcy Lędyczka mełli w tutejszym młynie. [6](https://pol
 
 W 1945 roku gazeta wymieniła je razem z Cierzniami. [38](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Ma [własną kronikę](https://adamzorib.github.io/barkowo/).
 
-**Kroniki okolicy** [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Kijno](https://adamzorib.github.io/kijno/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Rozwory](https://adamzorib.github.io/rozwory/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Cierzniach z mapy
 
@@ -448,7 +450,7 @@ Cierznie, bis 1945 Peterswalde, wurde 1351 angelegt. Der Komtur von Schlochau ga
 
 Durch das Dorf führte die Straße von Berlin nach Königsberg. Um 1800 gab es hier eine Poststation. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Die katholische Fachwerkkirche stammt von 1785. [66](https://zabytek.pl/pl/obiekty/cierznie-kosciol-fil-pw-sw-piotra-i-pawla-apostolow) Am 15. Juli 1896 brannten acht Gehöfte ab, drei Kinder starben. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
 
-Einwohner: 275 im Jahr 1823, 678 im Jahr 1868, 761 im Jahr 1895, 643 im Jahr 1910. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 275 im Jahr 1823, 729 im Jahr 1871, 761 im Jahr 1895, 643 im Jahr 1910. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Zur Familienforschung: 1910 evangelisches Kirchspiel Prützenwalde, Standesamt Peterswalde. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Früher evangelisch zu Landeck, katholisch zu Heinrichswalde. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
@@ -669,7 +671,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 71. [A. Topolewicz, Prefabrykowane belki mostowe typu „kujan”, Inżynieria i Budownictwo 6/2005](https://polona.pl/preview/3734ff80-ce01-46dd-ac8e-9d282f318ba4) · PL  
    S. 327: most koło Cierzni przez Chrząstową, jeden z dwóch pierwszych na belkach typu „kujan”, ok. 1960. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+72. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486–487, nr 70 „Peterswalde”: 729 osób, 90 domów, 416 urodzonych na miejscu; w 1867 roku 754 osoby. — Odczyt ze skanu · XII 2026
+
+73. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
