@@ -348,7 +348,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o tej nazwie było bardzo dużo, między innymi pod Sztumem i Ostródą. Zawsze sprawdzaj powiat. W starych dokumentach są też zapisy Petirswald, Peterswolth i Pettersswaldt.
 
-W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Urząd stanu cywilnego był na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
+W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
 Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [72](https://adamzorib.github.io/czarne/przodkowie.html)
 
