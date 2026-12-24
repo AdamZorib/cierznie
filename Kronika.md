@@ -372,7 +372,7 @@ W 1521 roku mieszkańcy Lędyczka mełli w tutejszym młynie. [6](https://pol
 
 W 1945 roku gazeta wymieniła je razem z Cierzniami. [33](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Ma [własną kronikę](https://adamzorib.github.io/barkowo/).
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Kijno](https://adamzorib.github.io/kijno/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Cierzniach z mapy
 
