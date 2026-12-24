@@ -310,6 +310,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 632 | Spis powszechny. Cała gmina. [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [73](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 132 rodziny | 88 polskich i 44 ukraińskie. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
+| 2002 | 234 | Spis powszechny. [74](https://www.polskawliczbach.pl/wies_Cierznie) |
 | 2021 | 190 | Wieś. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) |
 
 ### Imiona i nazwiska
@@ -354,7 +355,7 @@ W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o te
 
 W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Katolicka parafia i urząd stanu cywilnego były na miejscu. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -679,7 +680,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Peterswalde: 1925: 642, 1933: 632, 1939: 611. — Sprawdzono ze źródłem · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Cierznie) · PL  
+   Mieszkańcy w spisach powszechnych: 234 w 2002 roku i 190 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
