@@ -86,7 +86,7 @@ Mała trąbka przy Peterswalde to znak poczty. Niżej młyn i karczma Buschkrug
 
 ### Piękna Róża
 
-W styczniu, najpewniej 1822 roku, nocował tu Wasilij Żukowski, sławny rosyjski poeta. Pisał dziennik w wielkim skrócie: „Jastrow. Piękna Róża. Peterswalde; nocowałem”. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180) O Cierzniach ani słowa więcej. Kim była Róża z Jastrowia, nie wiemy.
+Sławny rosyjski poeta Wasilij Żukowski był tu co najmniej dwa razy. W październiku 1820 roku jechał do Berlina i zapisał: „Peterswalde. Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) W styczniu, najpewniej 1822 roku, wracał i został na noc. Dziennik znowu jest krótki: „Jastrow. Piękna Róża. Peterswalde; nocowałem”. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180) O Cierzniach ani słowa więcej. Kim była Róża z Jastrowia, nie wiemy.
 
 ### Generał, dwa powozy i zła gospoda
 
@@ -251,6 +251,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1785** — Staje kościół w kratę. [66](https://zabytek.pl/pl/obiekty/cierznie-kosciol-fil-pw-sw-piotra-i-pawla-apostolow)
 
 **ok. 1800** — Trąbka pocztowa na mapie. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+**X 1820** — Wasilij Żukowski zapisuje: „Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
 
 **I 1822** — Nocuje tu Wasilij Żukowski. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180)
 
@@ -723,6 +725,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66) · DE  
    S. 65: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+84. [Dzienniki Wasilija Żukowskiego, wyd. I. Byczkow, 1903 (po rosyjsku), s. 74](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) · RU  
+   Podróż z Rosji do Berlina, wpis pod 12 października 1820 roku według starego kalendarza, czyli 24 października według naszego: Chojnice, Człuchów, Peterswalde, Jastrowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
