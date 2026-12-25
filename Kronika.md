@@ -152,6 +152,12 @@ Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowe
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
 
+### Chciał budować, trafił na pocztę
+
+Friedrich Schultz z Cierzni zdał maturę w Chojnicach w 1865 roku. Zapisał, że chce budować. Rok później uczył się pracy na poczcie. [79](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) [80](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n34)
+
+O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w [Debrznie](https://adamzorib.github.io/debrzno/), a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+
 ### Centrala z jednym abonentem
 
 W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
@@ -170,7 +176,7 @@ W 1945 roku wielka droga stała się celem armii. 27 lutego amerykańska gazet
 
 ### Starosta w drugi czwartek
 
-Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina). Należało do niej osiem miejscowości, między innymi [Bińcze](https://adamzorib.github.io/bincze/), [Domisław](https://adamzorib.github.io/domislaw/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), [Sokole](https://adamzorib.github.io/sokole/) i [Sierpowo](https://adamzorib.github.io/sierpowo/). [39](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W drugi czwartek miesiąca o dziesiątej przyjmował tu starosta. [40](https://polona.pl/preview/3ba56bba-fc38-41ef-a378-38fcbcb59966) W 1954 roku z gminy została [gromada](https://adamzorib.github.io/czarne/slownik.html#gromada) z trzema wsiami, a z końcem 1961 roku i ją zniesiono. Od tej pory Cierznie należą do [Debrzna](https://adamzorib.github.io/debrzno/). [42](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [43](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
+Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina). Należało do niej osiem miejscowości, między innymi [Bińcze](https://adamzorib.github.io/bincze/), [Domisław](https://adamzorib.github.io/domislaw/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), [Sokole](https://adamzorib.github.io/sokole/) i [Sierpowo](https://adamzorib.github.io/sierpowo/). [39](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W drugi czwartek miesiąca o dziesiątej przyjmował tu starosta. [40](https://polona.pl/preview/3ba56bba-fc38-41ef-a378-38fcbcb59966) W 1954 roku z gminy została [gromada](https://adamzorib.github.io/czarne/slownik.html#gromada) z trzema wsiami, a z końcem 1961 roku i ją zniesiono. Od tej pory Cierznie należą do Debrzna. [42](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [43](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
 ### Trzy narody w jednej wsi
 
@@ -702,6 +708,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
    S. 119: pstrągi aż do Buschkrug i niechęć do brzany. — Odczyt ze skanu · XII 2026
+
+79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1865](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) · DE  
+   S. 25: maturzyści, 1 sierpnia 1864, 21 marca i 31 lipca 1865. — Odczyt ze skanu · XII 2026
+
+80. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n34) · DE  
+   S. 35: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+81. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) · DE  
+   S. 52: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+82. [Program progimnazjum w Debrznie (Pr. Friedland), 1898](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) · DE  
+   S. 12: absolwenci ze świadectwem dojrzałości do obersekundy i początek spisu uczniów 1897/98. — Odczyt ze skanu · XII 2026
+
+83. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66) · DE  
+   S. 65: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
