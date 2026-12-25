@@ -130,6 +130,8 @@ Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie da�
 
 12 sierpnia 1887 roku przyjechał do wsi botanik Robert Caspary. Przez następne dni chodził stąd nad okoliczne jeziora. W stawie przy młynie znalazł grzybienie białe, zwane też liliami wodnymi. A na murze przy kościele paprotkę. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
+Cztery lata później opisano strugę, która poruszała tutejszy młyn. Jesienią pstrągi wpływały do niej ze Szczyry i dochodziły aż do karczmy Buschkrug. Były w niej też brzany, ale ludzie ich nie lubili, bo miały być trujące. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
 ### Ogień w żniwa
 
 15 lipca 1896 roku około szóstej po południu prawie cała wieś była w polu. Trwały żniwa i susza, a domy kryto słomą. Dzieci bawiły się zapałkami. Spłonęło osiem gospodarstw. Zginęło troje dzieci. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
@@ -697,6 +699,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+78. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
+   S. 119: pstrągi aż do Buschkrug i niechęć do brzany. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
