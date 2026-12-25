@@ -172,13 +172,17 @@ W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Sc
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
 
+### Kolej na papierze
+
+Jesienią 1898 roku Cierznie były na liście miejscowości, przez które miała iść mała kolej z Człuchowa do Jastrowia. Stoją na niej między Rozworami a Ostrzą. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Śladu po takich torach nie znaleźliśmy.
+
 ### Wino na weselu
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
 
 ### Kto zatrzymuje wodę
 
-W marcu 1901 roku do sejmu w Berlinie trafiła prośba młynarza Neumanna z młyna Rosenfelde koło Cierzni. Chciał, żeby zabroniono młynarzowi powyżej spiętrzać wodę. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kim był ten drugi, gazeta nie napisała. Młynarza z samych Cierzni, F. Eggebrechta, Neumann pewnie znał. W 1897 roku Eggebrecht był w powiecie mężem zaufania zakładu, który ubezpieczał młynarzy od wypadków, a Neumann jego zastępcą. [91](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=383) Czy to o niego poszło i co odpowiedział sejm, nie wiemy.
+W marcu 1901 roku do sejmu w Berlinie trafiła prośba młynarza Neumanna z młyna Rosenfelde koło Cierzni. Chciał, żeby zabroniono młynarzowi powyżej spiętrzać wodę. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kim był ten drugi, gazeta nie napisała. Młynarza z samych Cierzni, F. Eggebrechta, Neumann pewnie znał. W 1891 roku Eggebrecht został urzędnikiem stanu cywilnego. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_148_245715/page/n4) W 1897 roku był w powiecie mężem zaufania zakładu, który ubezpieczał młynarzy od wypadków, a Neumann jego zastępcą. [91](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=383) Czy to o niego poszło i co odpowiedział sejm, nie wiemy.
 
 ### Chciał budować, trafił na pocztę
 
@@ -188,7 +192,7 @@ O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczeci
 
 ### Centrala z jednym abonentem
 
-W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Trzy lata później można już było stąd zadzwonić, na przykład do Debrzna. Płaciło się na poczcie: 25 fenigów za trzy minuty i drugie tyle za przywołanie rozmówcy do aparatu. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ![Piętnaście telefonów](assets/telefony1914.webp)
 
@@ -809,6 +813,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Peterswalde”. — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+97. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 148, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_148_245715/page/n4) · DE  
+   Wiadomość o nowym urzędniku stanu cywilnego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
