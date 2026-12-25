@@ -8,7 +8,7 @@ Cierznie leżą przy szosie nr 22. Kiedyś była to wielka droga z Berlina do K
 
 ### Sołtys Piotr
 
-20 czerwca 1351 roku krzyżacki komtur z Człuchowa dał „uczciwemu sołtysowi Piotrowi” 71 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Miał sprowadzić ludzi i założyć wieś. Cztery łany dostał ksiądz, siedem Piotr. Osadnicy przez dziesięć lat nie płacili nic. Potem musieli co roku oddawać z każdego łanu zboże i dwie kury, a przez trzy dni pracować przy sianie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+20 czerwca 1351 roku krzyżacki komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał „uczciwemu sołtysowi Piotrowi” 71 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Miał sprowadzić ludzi i założyć wieś. Cztery łany dostał ksiądz, siedem Piotr. Osadnicy przez dziesięć lat nie płacili nic. Potem musieli co roku oddawać z każdego łanu zboże i dwie kury, a przez trzy dni pracować przy sianie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„In Petirswald”](assets/przywilej1351.webp)
 
@@ -106,7 +106,7 @@ August Moritz Reuter trzymał w Cierzniach konie pocztowe. W 1849 roku zosta�
 
 ### Wieś rośnie
 
-W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
+W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
 
 ## 1871–1945 · Ludzie, o których pisały gazety
 
@@ -142,9 +142,13 @@ Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Cz
 
 ### Rybie głowy pod stołem
 
-W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
+W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
+
+### Wino na weselu
+
+Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
 
 ### Centrala z jednym abonentem
 
@@ -302,17 +306,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1823 | 290 | 275 we wsi, 7 w młynie, 8 w leśniczówce. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) |
 | przed 1867 | 678 | Sama wieś, 81 domów. 601 ewangelików, 77 katolików. Druk z 1868 roku. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
-| 1867 | 754 | Spis powszechny. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
-| 1871 | 729 | 90 domów. 652 ewangelików, 69 katolików, 8 Żydów. [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1867 | 754 | Spis powszechny. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1871 | 729 | 90 domów. 652 ewangelików, 69 katolików, 8 Żydów. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 709 | 91 domów. 636 ewangelików, 62 katolików, 11 Żydów. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 761 | 92 domy. 663 ewangelików, 85 katolików, 13 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
 | 1905 | 679 | 93 domy. 596 ewangelików, 78 katolików, 5 Żydów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 643 | 100 domów. 567 ewangelików, 70 katolików, 4 Żydów. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
-| 1925 | 642 | Spis powszechny. Cała gmina. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 632 | Spis powszechny. Cała gmina. [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [74](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 642 | Spis powszechny. Cała gmina. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 632 | Spis powszechny. Cała gmina. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 132 rodziny | 88 polskich i 44 ukraińskie. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
-| 2002 | 234 | Spis powszechny. [75](https://www.polskawliczbach.pl/wies_Cierznie) |
+| 2002 | 234 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Cierznie) |
 | 2021 | 190 | Wieś. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) |
 
 ### Imiona i nazwiska
@@ -357,7 +361,7 @@ W niemieckich wykazach szukaj zestawu *Peterswalde, Kreis Schlochau*. Wsi o te
 
 W 1910 roku ewangelicy należeli do parafii w Prusinowie, po niemiecku Prützenwalde. Urząd stanu cywilnego był na miejscu. Spis podaje tu też parafię katolicką, choć kościół był filią Uniechowa. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) W książce z 1868 roku ewangelików zapisano do Lędyczka (Landeck), a katolików do Uniechowa (Heinrichswalde). [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -455,7 +459,7 @@ Cierznie, bis 1945 Peterswalde, wurde 1351 angelegt. Der Komtur von Schlochau ga
 
 Durch das Dorf führte die Straße von Berlin nach Königsberg. Um 1800 gab es hier eine Poststation. [59](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Die katholische Fachwerkkirche stammt von 1785. [66](https://zabytek.pl/pl/obiekty/cierznie-kosciol-fil-pw-sw-piotra-i-pawla-apostolow) Am 15. Juli 1896 brannten acht Gehöfte ab, drei Kinder starben. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
 
-Einwohner: 275 im Jahr 1823, 729 im Jahr 1871, 761 im Jahr 1895, 643 im Jahr 1910. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) [72](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
+Einwohner: 275 im Jahr 1823, 729 im Jahr 1871, 761 im Jahr 1895, 643 im Jahr 1910. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up)
 
 Zur Familienforschung: 1910 evangelisches Kirchspiel Prützenwalde, Standesamt Peterswalde. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) Früher evangelisch zu Landeck, katholisch zu Heinrichswalde. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up)
 
@@ -676,19 +680,22 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 71. [A. Topolewicz, Prefabrykowane belki mostowe typu „kujan”, Inżynieria i Budownictwo 6/2005](https://polona.pl/preview/3734ff80-ce01-46dd-ac8e-9d282f318ba4) · PL  
    S. 327: most koło Cierzni przez Chrząstową, jeden z dwóch pierwszych na belkach typu „kujan”, ok. 1960. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+72. [„Der Gesellige”, Grudziądz, nr 104, 5 V 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) · DE  
+   Wiadomość z 3 maja o napadzie na dom handlarza Lewinskiego w Peterswalde. — Odczyt ze skanu · XII 2026
+
+73. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 70 „Peterswalde”: 729 osób, 90 domów, 416 urodzonych na miejscu; w 1867 roku 754 osoby. — Odczyt ze skanu · XII 2026
 
-73. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
+74. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
    S. 84, nr 32: szkoła ewangelicka, 2 klasy, 2 nauczycieli, 130 uczniów; Bodo Wedell i Eugen Schmeling. Nr 38, Schönwerder: Robert Krause, ur. 3 VI 1862. — Odczyt ze skanu · XII 2026
 
-74. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+75. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Peterswalde: 1925: 642, 1933: 632, 1939: 611. — Sprawdzono ze źródłem · XII 2026
 
-75. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Cierznie) · PL  
+76. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Cierznie) · PL  
    Mieszkańcy w spisach powszechnych: 234 w 2002 roku i 190 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
