@@ -86,7 +86,7 @@ Mała trąbka przy Peterswalde to znak poczty. Niżej młyn i karczma Buschkrug
 
 ### Piękna Róża
 
-Sławny rosyjski poeta Wasilij Żukowski był tu co najmniej dwa razy. W październiku 1820 roku jechał do Berlina i zapisał: „Peterswalde. Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) W styczniu, najpewniej 1822 roku, wracał i został na noc. Dziennik znowu jest krótki: „Jastrow. Piękna Róża. Peterswalde; nocowałem”. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180) O Cierzniach ani słowa więcej. Kim była Róża z Jastrowia, nie wiemy.
+Sławny rosyjski poeta Wasilij Żukowski był tu co najmniej dwa razy. W październiku 1820 roku jechał do Berlina i zapisał: „Peterswalde. Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) O Jastrowiu, dalej na tej samej trasie, napisał trochę więcej: „Szachowe miasteczko i bardzo ładne”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) W styczniu, najpewniej 1822 roku, wracał i został na noc. Dziennik znowu jest krótki: „Jastrow. Piękna Róża. Peterswalde; nocowałem”. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180) O Cierzniach ani słowa więcej. Kim była Róża z Jastrowia, nie wiemy.
 
 ### Generał, dwa powozy i zła gospoda
 
@@ -110,6 +110,20 @@ W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej ni�
 
 ## 1871–1945 · Ludzie, o których pisały gazety
 
+### Nóż za plecami
+
+28 października 1873 roku wybierano w Cierzniach elektorów, czyli ludzi, którzy mieli potem wybrać posłów do pruskiego sejmu. Głosowano w trzech klasach, zależnie od podatków. W pierwszej, najbogatszej, głosowało czterech ludzi. Właściciel majątku Bathke dostał dwa głosy, gospodarze Mathews i Kannenberg po jednym. Trzeba było wylosować, który z nich zmierzy się z Bathkem. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
+
+Bathke był też przewodniczącym komisji. [88](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=432) Wziął nóż i trzymał go za plecami, ostrzem w jedną stronę, grzbietem w drugą. Gospodarz Doepke wybrał: „ostrze”. Po stronie ostrza stał Kannenberg, więc ciągnął pierwszy. Bathke trzymał w ręce ze cztery paski papieru różnej długości. Kannenberg wyciągnął dłuższy niż Mathews. W drugim głosowaniu wygrał jednak Bathke, trzema głosami. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
+
+![Ostrze czy grzbiet](assets/noz-i-paski-1875.webp)
+
+Sprawozdanie komisji pruskiego sejmu. W ósmym wierszu: „hinter sich ein Messer mit der Schneide”, za sobą nóż ostrzem w jedną stronę. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
+
+Sprawa trafiła do sejmu w Berlinie. Przesłuchano całą komisję. Byli w niej też nauczyciel Wedell i dozorca szosy Reinke. Wszyscy oprócz Mathewsa uważali, że Bathke wygrałby i tak. Z czterech wyborców tylko Mathews trzymał z partią polsko-katolicką, trzej pozostali z niemiecko-ewangelicką. [86](https://www.digitale-sammlungen.de/de/view/bsb11177521?page=371) Regulamin mówił jednak, że los ma ciągnąć przewodniczący własną ręką. Komisja sejmowa jednogłośnie uznała wybór Bathkego za nieważny. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842) 23 kwietnia 1875 roku cały sejm też go unieważnił i zażądał nowych wyborów. [87](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22)
+
+W druku o tych wyborach są jeszcze dwie historie z okolicy: o [liście wyborców z Uniechowa](https://adamzorib.github.io/uniechow/#lista1873), której nie ogłoszono, i o [młynarzu z Łękini](https://adamzorib.github.io/lekinia/#mlynarz), któremu za głos podobno obiecywano pieniądze.
+
 ### Podróż umierającej
 
 Zimą na przełomie 1876 i 1877 roku parafia w Uniechowie nie miała księdza. Rząd pruski walczył z Kościołem i karał kapłanów, którzy zastępowali innych bez jego zgody. Stara, ciężko chora kobieta z Cierzni kazała się więc zawieźć wozem do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). To ponad dziesięć kilometrów. Ksiądz udzielił jej ostatnich sakramentów, a ona ze wzruszeniem dziękowała Bogu. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
@@ -132,6 +146,10 @@ Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie da�
 
 Cztery lata później opisano strugę, która poruszała tutejszy młyn. Jesienią pstrągi wpływały do niej ze Szczyry i dochodziły aż do karczmy Buschkrug. Były w niej też brzany, ale ludzie ich nie lubili, bo miały być trujące. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
+### Nagroda dla żandarma
+
+W Cierzniach stacjonował żandarm Klein. Gazeta z marca 1890 roku wymienia go dwa razy wśród ludzi nagrodzonych przez niemieckie towarzystwo ochrony łowiectwa. Dostał 36 i 6 marek. Kilku leśników nagrodzono zamiast pieniędzy myśliwskim nożem, a jednego lornetką. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531) Za co były nagrody, gazeta nie wyjaśnia. Pewnie za łapanie kłusowników.
+
 ### Ogień w żniwa
 
 15 lipca 1896 roku około szóstej po południu prawie cała wieś była w polu. Trwały żniwa i susza, a domy kryto słomą. Dzieci bawiły się zapałkami. Spłonęło osiem gospodarstw. Zginęło troje dzieci. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
@@ -144,7 +162,7 @@ Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Cz
 
 ### Rybie głowy pod stołem
 
-W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
+W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. Wedell od dwóch lat miał państwowe odznaczenie. [94](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
 
@@ -152,11 +170,15 @@ Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowe
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
 
+### Kto zatrzymuje wodę
+
+W marcu 1901 roku do sejmu w Berlinie trafiła prośba młynarza Neumanna z młyna Rosenfelde koło Cierzni. Chciał, żeby zabroniono młynarzowi powyżej spiętrzać wodę. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kim był ten drugi, gazeta nie napisała. Młynarza z samych Cierzni, F. Eggebrechta, Neumann pewnie znał. W 1897 roku Eggebrecht był w powiecie mężem zaufania zakładu, który ubezpieczał młynarzy od wypadków, a Neumann jego zastępcą. [91](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=383) Czy to o niego poszło i co odpowiedział sejm, nie wiemy.
+
 ### Chciał budować, trafił na pocztę
 
 Friedrich Schultz z Cierzni zdał maturę w Chojnicach w 1865 roku. Zapisał, że chce budować. Rok później uczył się pracy na poczcie. [79](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) [80](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n34)
 
-O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w [Debrznie](https://adamzorib.github.io/debrzno/), a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) W 1907 roku awansował na radcę i odtąd nadzorował lasy koło Kwidzyna i Wałcza. Zmarł 9 marca 1917 roku. [93](https://archive.org/details/deutsche-forst-zeitung-32) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w [Debrznie](https://adamzorib.github.io/debrzno/), a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
 
 ### Centrala z jednym abonentem
 
@@ -167,6 +189,16 @@ W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31
 Centrala w Cierzniach. Prawie wszystkie numery są z sąsiednich wsi. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 W 1927 roku do szkoły chodziło 80 dzieci, równo tylu chłopców, co dziewczynek. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+### Siedemdziesiąt lat razem
+
+28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie.
+
+![„70 lat po ślubie”](assets/siedemdziesiat-lat-1931.webp)
+
+Notatka z berlińskiego pisma „Ostland”. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up)
+
+Czy to ten sam Schewe, który w 1914 roku miał telefon, nie wiemy. Mógł to być on albo ktoś z rodziny.
 
 ### Droga na pierwszej stronie
 
@@ -264,11 +296,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1849** — Reuter zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=46)
 
+**28 X 1873** — Losowanie z nożem w wyborach. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
+
 **zima 1876/77** — Umierająca kobieta jedzie do Chrząstowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
 **12 VIII 1887** — Przyjeżdża botanik Caspary. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 **II 1888** — Znika wdowa Gohr. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571)
+
+**III 1890** — Dwie nagrody dla żandarma Kleina. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531)
 
 **1895** — 761 mieszkańców, najwięcej w dziejach. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
@@ -279,6 +315,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914** — Centrala z piętnastoma numerami. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 **1 V 1927** — 80 dzieci w szkole. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+
+**28 XII 1930** — Siedemdziesiąta rocznica ślubu Schewów. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up)
 
 **24 II 1945** — Wieś zajmuje Armia Czerwona. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -352,6 +390,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Agatha Müller** — wdowa, sprzedawała młyn w 1836 roku
 
 **August Moritz Reuter** — trzymał konie pocztowe, poseł w 1849 roku
+
+**Bathke, Mathews, Kannenberg i Doepke** — brali udział w losowaniu z nożem w 1873 roku
 
 **Karoline Gohr** — wdowa, zginęła w 1888 roku
 
@@ -728,6 +768,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [Dzienniki Wasilija Żukowskiego, wyd. I. Byczkow, 1903 (po rosyjsku), s. 74](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) · RU  
    Podróż z Rosji do Berlina, wpis pod 12 października 1820 roku według starego kalendarza, czyli 24 października według naszego: Chojnice, Człuchów, Peterswalde, Jastrowie. — Odczyt ze skanu · XII 2026
+
+85. [Verhandlungen des Hauses der Abgeordneten, 12. Legislaturperiode, II. Session 1875, druk nr 246](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842) · DE  
+   S. 1–3: sprawozdanie o wyborach w powiatach chojnickim i człuchowskim. Zeznania komisji z Peterswalde: nóż za plecami, paski papieru, wybór Bathkego do unieważnienia. — Odczyt ze skanu · XII 2026
+
+86. [Stenographische Berichte des Hauses der Abgeordneten, sesja 1873–1874, druk nr 431 (20 V 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177521?page=371) · DE  
+   S. 2201: to samo zdarzenie; Mathews jako jedyny wyborca pierwszej klasy należał do partii „polsko-katolickiej”. — Odczyt ze skanu · XII 2026
+
+87. [Uebersicht über die Geschäftsthätigkeit des Preußischen Hauses der Abgeordneten, II. Session 1875](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22) · DE  
+   S. 12–13 i 50 oraz wykaz mówców, s. 34: 23 IV 1875 sejm unieważnił wybór elektorów Badtkego z Peterswalde i Streitza z Heinrichswalde i zażądał nowych wyborów. Poseł Wehr sam złożył mandat. — Odczyt ze skanu · XII 2026
+
+88. [Verhandlungen des Hauses der Abgeordneten, sesja 1873–1874, druk nr 220 (23 I 1874)](https://www.digitale-sammlungen.de/de/view/bsb11177526?page=432) · DE  
+   S. 10–12: pierwsze zastrzeżenie do wyborów w Peterswalde (okręg nr 29), podział czterech głosów. — Odczyt ze skanu · XII 2026
+
+89. [Ostland (Berlin), rocznik 12, nr 1, 2 I 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) · DE  
+   S. 10: Carl i Berta Schewe z Peterswalde, 70 lat małżeństwa 28 XII 1930, list i dar premiera Prus. — Odczyt ze skanu · XII 2026
+
+90. [Thorner Ostdeutsche Zeitung, nr 64, 16 III 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) · DE  
+   Wykaz petycji do sejmu pruskiego: Neumann z Rosenfelder Mühle pod Peterswalde przeciw piętrzeniu wody przez młynarza z góry rzeki. — Tekst rozpoznany maszynowo · XII 2026
+
+91. [Amtsblatt für den Regierungsbezirk Marienwerder, 1897](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=383) · DE  
+   Mężowie zaufania młynarzy: F. Eggebrecht w Peterswalde, zastępca E. Neumann w Rosenfelder Mühle. — Tekst rozpoznany maszynowo · XII 2026
+
+92. [Altpreußische Zeitung (Elbląg), nr 62, 14 III 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531) · DE  
+   Nagrody niemieckiego towarzystwa ochrony łowiectwa: żandarm Klein z Peterswalde, 36 i 6 marek. — Tekst rozpoznany maszynowo · XII 2026
+
+93. [Deutsche Forst-Zeitung, t. 32, nr 13, 1917](https://archive.org/details/deutsche-forst-zeitung-32) · DE  
+   Wspomnienie: Wilhelm Alfred Reuter, syn właściciela majątku w Peterswalde, ur. 22 III 1863, zm. 9 III 1917, radca leśny. — Tekst rozpoznany maszynowo · XII 2026
+
+94. [Zentralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1885](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) · DE  
+   S. 244: Allgemeines Ehrenzeichen dla Wedella, ewangelickiego nauczyciela w Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
