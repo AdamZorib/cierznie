@@ -88,6 +88,12 @@ Mała trąbka przy Peterswalde to znak poczty. Niżej młyn i karczma Buschkrug
 
 Sławny rosyjski poeta Wasilij Żukowski był tu co najmniej dwa razy. W październiku 1820 roku jechał do Berlina i zapisał: „Peterswalde. Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) O Jastrowiu, dalej na tej samej trasie, napisał trochę więcej: „Szachowe miasteczko i bardzo ładne”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78) W styczniu, najpewniej 1822 roku, wracał i został na noc. Dziennik znowu jest krótki: „Jastrow. Piękna Róża. Peterswalde; nocowałem”. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180) O Cierzniach ani słowa więcej. Kim była Róża z Jastrowia, nie wiemy.
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Peterswalde”, najpewniej szkoła wiejska w Cierzniach. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) Wieś miała wtedy 275 mieszkańców. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37)
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Generał, dwa powozy i zła gospoda
 
 W maju 1830 roku nocował tu generał Gregor von Berg z rosyjskiej armii. Jechał z Estonii do Karlsbadu z żoną, dziećmi, pokojówką, kamerdynerem i służącym. Mieli dwa powozy. We wspomnieniach chwalił pruskie konie i „piękną szosę”. Narzekał za to na noclegi. Podróżny trafia zwykle do złej gospody i dostaje marny poczęstunek. [16](https://www.digitale-sammlungen.de/de/view/bsb10983504?page=389) Czy myślał właśnie o Cierzniach, nie napisał.
@@ -287,6 +293,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1820** — Wasilij Żukowski zapisuje: „Kawa”. [84](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=78)
 
 **I 1822** — Nocuje tu Wasilij Żukowski. [15](https://www.digitale-sammlungen.de/de/view/bsb12068354?page=180)
+
+**1823** — Szkoła w Cierzniach zamawia kronikę wydaną w Królewcu. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **V 1830** — Nocleg generała von Berga. [16](https://www.digitale-sammlungen.de/de/view/bsb10983504?page=389)
 
@@ -798,6 +806,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [Zentralblatt für die gesamte Unterrichts-Verwaltung in Preußen, 1885](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) · DE  
    S. 244: Allgemeines Ehrenzeichen dla Wedella, ewangelickiego nauczyciela w Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
+
+95. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Peterswalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
