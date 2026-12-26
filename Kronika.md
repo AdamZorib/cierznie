@@ -206,6 +206,14 @@ Centrala w Cierzniach. Prawie wszystkie numery są z sąsiednich wsi. [35](htt
 
 W 1927 roku do szkoły chodziło 80 dzieci, równo tylu chłopców, co dziewczynek. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 153 wpisy z miejscem Peterswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterwalde. To 122 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 25 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Karl Kromerey. Z 1915 roku: August Westphal, Adolf Stern, Robert Erdmann, Erwin Krause, Friedrich Martin Bessert, Albert Zimmermann, Gerhard Teichgräber. Z 1916 roku: Friedrich Werner, Otto Birkholz, Wilhelm Bessert. Z 1917 roku: August Molzahn, Kurt Schmidt, August Teichgräber, Albert Reglin, Karl Wudtke, Hugo Gohr, Erich Gohr, Friedrich Peglau. Z 1918 roku: Karl Erdmann, Albert Teichgräber, Paul Kromrey, Albert Stern, Paul Rübling, Emil Zech. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Karl Erdmann był na listach trzy razy. W styczniu 1917 i w styczniu 1918 roku był ranny. W lipcu 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ### Siedemdziesiąt lat razem
 
 28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie.
@@ -331,6 +339,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1904** — Książka nauczyciela Krausego o zwyczajach. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783)
 
 **1914** — Centrala z piętnastoma numerami. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
 **1 V 1927** — 80 dzieci w szkole. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -834,6 +844,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Die Presse”, Toruń, nr 41, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_041_168287/page/n6) · DE  
    Egzamin w katolickim seminarium nauczycielskim w Toruniu, luty 1913 — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 153 wpisy z miejscem Peterswalde, Kreis Schlochau, 122 różne nazwiska z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
