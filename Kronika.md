@@ -210,7 +210,7 @@ W 1927 roku do szkoły chodziło 80 dzieci, równo tylu chłopców, co dziewcz
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 153 wpisy z miejscem Peterswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterwalde. To 122 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 25 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Karl Kromerey. Z 1915 roku: August Westphal, Adolf Stern, Robert Erdmann, Erwin Krause, Friedrich Martin Bessert, Albert Zimmermann, Gerhard Teichgräber. Z 1916 roku: Friedrich Werner, Otto Birkholz, Wilhelm Bessert. Z 1917 roku: August Molzahn, Kurt Schmidt, August Teichgräber, Albert Reglin, Karl Wudtke, Hugo Gohr, Erich Gohr, Friedrich Peglau. Z 1918 roku: Karl Erdmann, Albert Teichgräber, Paul Kromrey, Albert Stern, Paul Rübling, Emil Zech. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1914 roku: Karl Kromerey. Z 1915 roku: August Westphal, Adolf Stern, Robert Erdmann, Erwin Krause, Friedrich Martin Bessert, Albert Zimmermann, Gerhard Teichgräber. Z 1916 roku: Friedrich Werner, Otto Birkholz, Wilhelm Bessert. Z 1917 roku: August Molzahn, Kurt Schmidt, August Teichgräber, Albert Reglin, Karl Wudtke, Hugo Gohr, Erich Gohr, Friedrich Peglau. Z 1918 roku: Karl Erdmann, Albert Teichgräber, Paul Kromrey, Albert Stern, Paul Rübling, Emil Zech. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Karl Erdmann był na listach trzy razy. W styczniu 1917 i w styczniu 1918 roku był ranny. W lipcu 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -846,7 +846,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Egzamin w katolickim seminarium nauczycielskim w Toruniu, luty 1913 — Odczyt ze skanu · XII 2026
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 153 wpisy z miejscem Peterswalde, Kreis Schlochau, 122 różne nazwiska z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 153 wpisy z miejscem Peterswalde, Kreis Schlochau, 122 różne nazwiska z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
