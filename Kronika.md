@@ -330,11 +330,15 @@ W listopadzie 2005 roku burmistrz Debrzna opowiedział gazecie, że w ministe
 
 Elektrownia nie powstała. Jesienią 2008 roku teren Zielonego Parku nadal stał pusty. Gotowy był za to nowy zjazd z drogi krajowej nr 22. Kosztował 360 tysięcy złotych. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) W 2010 roku gmina ogłosiła przetarg na Inkubator Przedsiębiorczości. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
+Pod koniec 2009 roku gazeta opisała jeszcze jeden plan. Firma ze Słupska chciała postawić wiatraki koło Cierzni, [Strzeczony](https://adamzorib.github.io/strzeczona/) i [Słupi](https://adamzorib.github.io/slupia/). Mogło ich być razem nawet pięćdziesiąt, każdy wysoki na sto metrów. Radni wpisali te miejsca do planu gminy. Brakowało jeszcze zgody na podłączenie do sieci. Gazeta pisała, że pierwsze mogą stanąć w 2012 roku. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Czy stanęły, nie ustaliliśmy.
+
 ### Sztuka o wódce
 
 Na początku 2005 roku oficjalnie otwarto we wsi świetlicę po remoncie. Kosztował około 70 tysięcy złotych. Mieszkańcy używali jej już od kilku miesięcy. Były tu nawet gminne dożynki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 W maju 2005 roku dzieci ze świetlicy w Cierzniach zagrały w Debrznie dwa przedstawienia. Jedno było o Konstytucji 3 maja. Drugie miało tytuł „Nieszczęśliwe skutki wychodzą z wódki”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
+
+We wrześniu 2007 roku wieniec z Cierzni uznano za najładniejszy na dożynkach gminy w [Debrznie](https://adamzorib.github.io/debrzno/). [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
 
 ### Prąd, który palił telewizory
 
@@ -457,6 +461,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 2005** — Dzieci grają sztukę o wódce. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
 **10 XI 2005** — Gazeta pyta o elektrownię atomową. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
+**IX 2007** — Wieniec z Cierzni wygrywa na dożynkach gminy. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
+
+**XII 2009** — Gazeta o planie wiatraków koło Cierzni, Strzeczony i Słupi. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
 
 ## Liczby, nazwy, osoby
 
@@ -1006,6 +1014,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 III 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) · DE  
    S. 28, rejestr handlowy, Debrzno, 18 III: firma „Friedrich Eggebrecht, Mahl- und Schneidemühle Peterswalde” wygasła. — Odczyt ze skanu · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261) · PL  
+   S. 9: dożynki gminy Debrzno, zwycięski wieniec z Cierzni. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   S. 6: plany budowy wiatraków w powiecie, gmina Debrzno: Cierznie, Strzeczona i Słupia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
