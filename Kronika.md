@@ -260,7 +260,7 @@ Na zachodnim skraju wsi stoi dom z końca XVIII wieku. Od szczytu ma podcień, 
 
 ### Kwiaty i lekarz
 
-W dniu wyborów w 1965 roku kwiaty dostawał ten, kto głosował pierwszy. W Cierzniach dostała je Katarzyna Łukasz. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) Cztery lata później gazeta podała rzecz niezwykłą. W całym województwie koszalińskim państwo budowało w tym roku tylko jeden ośrodek zdrowia. Właśnie w Cierzniach. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69537) Otwarcie zapowiadano na początek 1971 roku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70643)
+W dniu wyborów w 1965 roku kwiaty dostawał ten, kto głosował pierwszy. W Cierzniach dostała je Katarzyna Łukasz. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) Cztery lata później gazeta podała rzecz niezwykłą. W całym województwie koszalińskim państwo budowało w tym roku tylko jeden ośrodek zdrowia. Właśnie w Cierzniach. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69537) W planach był już w 1966 roku. [104](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347) Otwarcie zapowiadano na początek 1971 roku. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70643) Kiedy naprawdę go otwarto, nie wiemy. W 2002 roku na drzwiach ośrodka wisiała tabliczka „Wejście dla dorosłych”. Gazeta żartowała: „Niestety nie wiemy czy dzieci w tej miejscowości nie chorują, czy też wchodzą do ośrodka innymi drzwiami”. [105](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392)
 
 ### Odmowa
 
@@ -269,6 +269,12 @@ W 1977 roku ukraińskie towarzystwo z Koszalina poprosiło, żeby dzieci mog�
 ### Przez Czarne
 
 Jesienią 1981 roku wichura zerwała linie telefoniczne. Kto chciał zadzwonić z Cierzni, musiał łączyć się przez [Czarne](https://adamzorib.github.io/czarne/miasto/). [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
+
+### Rury i książki
+
+W marcu 1985 roku budowano w Cierzniach wodociąg. Podobny skończono niedawno w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/). Potem rury miały dojść do [Prusinowa](https://adamzorib.github.io/prusinowo/), Drozdowa i Buki. Gazeta pisała, że wtedy wodę z wodociągu będą miały już wszystkie wsie sołeckie w gminie. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340)
+
+Książki można było wypożyczyć na miejscu. Biblioteka z Debrzna miała na wsi tylko dwie filie. Jedna była w Cierzniach, druga w Starym Gronowie. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
 
 ## Od 1989 · Wielkie plany przy wielkiej drodze
 
@@ -280,9 +286,11 @@ Po państwowym gospodarstwie rolnym zostało tu puste pole. Gmina kupiła je od 
 
 W listopadzie 2005 roku burmistrz Debrzna opowiedział gazecie, że w ministerstwie zapytano go o elektrownię atomową. Mogłaby stanąć na polu w Cierzniach. „Dla naszego rejonu byłaby to istna kopalnia złota”, mówił dziennikarzowi. Dziennikarz zapytał o zdanie sołtyskę Marię Ławrów. Odpowiedziała pytaniem z tytułu tego rozdziału. Przypomniała też Czarnobyl. Burmistrz Czarnego dodał, że przydałoby się jeszcze duże jezioro. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
 
-Elektrownia nie powstała. W 2010 roku gmina ogłosiła za to przetarg na Inkubator Przedsiębiorczości. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
+Elektrownia nie powstała. Jesienią 2008 roku teren Zielonego Parku nadal stał pusty. Gotowy był za to nowy zjazd z drogi krajowej nr 22. Kosztował 360 tysięcy złotych. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) W 2010 roku gmina ogłosiła przetarg na Inkubator Przedsiębiorczości. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82641)
 
 ### Sztuka o wódce
+
+Na początku 2005 roku oficjalnie otwarto we wsi świetlicę po remoncie. Kosztował około 70 tysięcy złotych. Mieszkańcy używali jej już od kilku miesięcy. Były tu nawet gminne dożynki. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 W maju 2005 roku dzieci ze świetlicy w Cierzniach zagrały w Debrznie dwa przedstawienia. Jedno było o Konstytucji 3 maja. Drugie miało tytuł „Nieszczęśliwe skutki wychodzą z wódki”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
@@ -380,7 +388,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1981** — Wichura zrywa linie telefoniczne. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
+**III 1985** — Budowa wodociągu. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340)
+
 **30 V 2004** — Prąd pali telewizory. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+**Początek 2005** — Oficjalne otwarcie świetlicy. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 **V 2005** — Dzieci grają sztukę o wódce. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
@@ -869,6 +881,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [„Der Gesellige”, Grudziądz, nr 269, 17 listopada 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) · DE  
    List jednego z gospodarzy: próby maszyny Bathkego u Schmidta w Peterswalde i u Holtza w Schönwerder. Dalszy ciąg na następnej stronie. — Odczyt ze skanu · XII 2026
+
+104. [Głos Koszaliński / Głos Słupski, nr 246 (4331), X 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66347) · PL  
+   Zapowiedź budowy ośrodków zdrowia w powiecie człuchowskim w latach 1966–1970. Cierznie wymienione jako pierwsze. — Tekst rozpoznany maszynowo · XII 2026
+
+105. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 III 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67392) · PL  
+   Tabliczka „Wejście dla dorosłych” na drzwiach ośrodka zdrowia w Cierzniach. — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Głos Pomorza, 15 III 1985, nr 63 (10189)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340) · PL  
+   Wodociągi w gminie Debrzno: gotowy w Starym Gronowie, budowany w Cierzniach, planowane w Prusinowie, Drozdowie i Buce. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Głos Pomorza, 22 III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
+   Biblioteka w Debrznie ma na wsi dwie filie, w Cierzniach i Starym Gronowie, oraz cztery punkty prowadzone społecznie. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 II 2005, nr 5 (329)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768) · PL  
+   Oficjalne otwarcie świetlicy w Cierzniach, używanej już od kilku miesięcy. Remont za około 70 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Dziennik Bałtycki, wydanie człuchowskie, 7 XI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) · PL  
+   Pole w Cierzniach stoi puste. Oddano zjazd z drogi krajowej nr 22 za 360 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
