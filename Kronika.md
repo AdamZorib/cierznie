@@ -94,6 +94,10 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [95](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Talar od poczty
+
+20 kwietnia 1827 roku był pożar w Przezmarku, po niemiecku Pr. Mark. Pocztowcy z wielu miast zebrali pieniądze dla pogorzelców. Köntzer, który prowadził pocztę w Peterswalde, najpewniej w Cierzniach, dał talara. Na liście stoi między ludźmi z Chojnic i z Człuchowa. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V27GMJS566WRNCRTMPZDFUMW6UOMAW6M?issuepage=9)
+
 ### Generał, dwa powozy i zła gospoda
 
 W maju 1830 roku nocował tu generał Gregor von Berg z rosyjskiej armii. Jechał z Estonii do Karlsbadu z żoną, dziećmi, pokojówką, kamerdynerem i służącym. Mieli dwa powozy. We wspomnieniach chwalił pruskie konie i „piękną szosę”. Narzekał za to na noclegi. Podróżny trafia zwykle do złej gospody i dostaje marny poczęstunek. [16](https://www.digitale-sammlungen.de/de/view/bsb10983504?page=389) Czy myślał właśnie o Cierzniach, nie napisał.
@@ -105,6 +109,16 @@ Młynarze zmieniali się dalej. W 1836 roku wdowa Agatha Müller ogłosiła, �
 ### Owoce na licytacji
 
 Za przejazd szosą płacono. 15 lipca 1839 roku w punkcie, gdzie zbierano opłaty, miała się odbyć licytacja. Kto da najwięcej, zbierze owoce z drzew przy drodze. [18](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449) Pięć lat później opłaty pobierał kapitan w stanie spoczynku von Ruminski. [20](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=158)
+
+### Nauczyciel Wedell
+
+26 stycznia 1841 roku Bodo Wedell dostał w Cierzniach posadę nauczyciela, na razie na trzy lata. [129](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n322/mode/1up) Już 12 sierpnia zatwierdzono go na stałe. [130](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) Siedem lat później podpisał list do berlińskich gazet, o którym mowa niżej. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+
+### List do gazety
+
+Wiosną 1848 roku Prusy miały dostać nowe prawo wyborcze. 26 marca ludzie z powiatu napisali w tej sprawie list do dwóch gazet w Berlinie. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) O co prosili króla, opowiada [kronika Prusinowa](https://adamzorib.github.io/prusinowo/).
+
+Z Cierzni podpisali się sołtys Reuter, nauczyciel Wedell, karczmarz Nitschke, ławnicy Flatau i Müller oraz gospodarze Faetke, Roeding i Mausolf. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Sołtysem mógł być August Moritz Reuter, późniejszy poseł. Źródła o pośle mówią jednak tylko o poczcie, a nie o tym, że był sołtysem.
 
 ### Poseł od koni
 
@@ -196,6 +210,12 @@ Jesienią 1898 roku Cierznie były na liście miejscowości, przez które miał
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
 
+### Kapitan na koniu
+
+19 września 1900 roku do Cierzni weszło wojsko wracające z manewrów. Kapitan H. z toruńskiego pułku najechał koniem na żonę gospodarza Alberta Bahra i przewrócił ją. Niedługo potem przyszedł do nich do domu ze swoim sierżantem. Zapytał, jak ona się czuje, i przeprosił. Bahr podobno go obraził. 5 października napisał jeszcze skargę do dowództwa w Gdańsku. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1)
+
+Kapitan nie chciał go karać. Rozumiał, że Bahr był wzburzony. Ale jego dywizja oddała sprawę do sądu. 18 marca 1901 roku sąd w Chojnicach skazał Bahra na 30 marek grzywny, a drugi zarzut umorzył. Prokurator żądał sześciu tygodni więzienia. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1) Co się stało żonie Bahra, gazeta nie napisała.
+
 ### Koniec wspólnej kasy
 
 Cierznie, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Rozwory](https://adamzorib.github.io/rozwory/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
@@ -203,6 +223,10 @@ Cierznie, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Rozwory](https:
 ### Kto zatrzymuje wodę
 
 W marcu 1901 roku do sejmu w Berlinie trafiła prośba młynarza Neumanna z młyna Rosenfelde koło Cierzni. Chciał, żeby zabroniono młynarzowi powyżej spiętrzać wodę. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kim był ten drugi, gazeta nie napisała. Młynarza z samych Cierzni, F. Eggebrechta, Neumann pewnie znał. W 1891 roku Eggebrecht został urzędnikiem stanu cywilnego. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_148_245715/page/n4) W 1897 roku był w powiecie mężem zaufania zakładu, który ubezpieczał młynarzy od wypadków, a Neumann jego zastępcą. [91](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=383) Czy to o niego poszło i co odpowiedział sejm, nie wiemy.
+
+### Medal dla piekarza
+
+Na początku lutego 1903 roku gazeta podała, że piekarz Karl Baumann z Cierzni dostał medal za ratowanie życia. [132](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_031_164122/page/n1) Kogo uratował i skąd, nie napisała.
 
 ### Chciał budować, trafił na pocztę
 
@@ -386,6 +410,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 VII 1839** — Licytacja owoców przy szosie. [18](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
+**26 I 1841** — Bodo Wedell zostaje nauczycielem. [129](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n322/mode/1up)
+
+**26 III 1848** — Ośmiu mieszkańców podpisuje list o prawie wyborczym. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+
 **1849** — Reuter zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=46)
 
 **I 1851** — Gazeta donosi o śmierci posła Reutera. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MDEIBMGN7U7U56CWP6DD5CUTFWLXOB?issuepage=2)
@@ -407,6 +435,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1895** — 761 mieszkańców, najwięcej w dziejach. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **15 VII 1896** — Płonie osiem gospodarstw. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
+
+**18 III 1901** — Grzywna dla gospodarza Bahra za obrazę kapitana, który przewrócił koniem jego żonę. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1)
+
+**II 1903** — Piekarz Karl Baumann dostaje medal za ratowanie życia. [132](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_031_164122/page/n1)
 
 **1904** — Książka nauczyciela Krausego o zwyczajach. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783)
 
@@ -1020,6 +1052,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 31 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
    S. 6: plany budowy wiatraków w powiecie, gmina Debrzno: Cierznie, Strzeczona i Słupia. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
+   list z powiatu człuchowskiego z 26 marca 1848 roku w sprawie prawa wyborczego, z podpisami — Odczyt ze skanu · XII 2026
+
+128. [Berlinische Nachrichten, 27 X 1827](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V27GMJS566WRNCRTMPZDFUMW6UOMAW6M?issuepage=9) · DE  
+   lista ofiarodawców dla pogorzelców z Pr. Mark — Odczyt ze skanu · XII 2026
+
+129. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 145](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n322/mode/1up) · DE  
+   Bodo Wedell dostaje posadę nauczyciela na trzy lata — Odczyt ze skanu · XII 2026
+
+130. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 383](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) · DE  
+   Bodo Wedell zostaje nauczycielem na stałe — Odczyt ze skanu · XII 2026
+
+131. [„Die Presse”, Toruń, nr 67, 20 III 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1) · DE  
+   Wiadomość z Chojnic z 18 marca: proces Alberta Bahra o obrazę kapitana — Odczyt ze skanu · XII 2026
+
+132. [„Die Presse”, Toruń, nr 31, 6 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_031_164122/page/n1) · DE  
+   Medal za ratowanie życia dla piekarza Karla Baumanna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
