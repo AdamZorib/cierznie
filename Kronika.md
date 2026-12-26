@@ -174,6 +174,10 @@ Karoline Gohr miała około sześćdziesięciu lat i mieszkała u zięcia. Mus
 
 Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie dał za wygraną. Przez krewnych dotarł aż do ministra w Berlinie. Ten przysłał jednego z najlepszych komisarzy, a on po niecałej dobie aresztował zięcia. [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497) Zięć przyznał się do morderstwa. Sąd w Chojnicach skazał go na śmierć, a jego żonę na trzy lata ciężkiego więzienia. [56](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) [57](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_147_153725/page/n1/mode/1up)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Cierznie połączono z [Lędyczkiem](https://adamzorib.github.io/ledyczek/) i [Prusinowem](https://adamzorib.github.io/prusinowo/). Przewodniczył Kannenberg z Prusinowa. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Nagroda dla żandarma
 
 W Cierzniach stacjonował żandarm Klein. Gazeta z marca 1890 roku wymienia go dwa razy wśród ludzi nagrodzonych przez niemieckie towarzystwo ochrony łowiectwa. Dostał 36 i 6 marek. Kilku leśników nagrodzono zamiast pieniędzy myśliwskim nożem, a jednego lornetką. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531) Za co były nagrody, gazeta nie wyjaśnia. Pewnie za łapanie kłusowników.
@@ -213,6 +217,8 @@ Jesienią 1898 roku Cierznie były na liście miejscowości, przez które miał
 ### Wino na weselu
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
+
+W czwartek 21 czerwca zamieszki wybuchły też w [Lędyczku](https://adamzorib.github.io/ledyczek/). Tłum wybił szyby w kilku żydowskich mieszkaniach, a miejscowa policja nie dawała sobie rady. Pomógł jej dopiero żandarm z Cierzni. Spokój wrócił około pierwszej w nocy. [140](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4)
 
 ### Kapitan na koniu
 
@@ -300,7 +306,7 @@ W marcu 1937 roku sąd wykreślił z rejestru firmę „Friedrich Eggebrecht�
 
 ### Siedemdziesiąt lat razem
 
-28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie. Dziesięć lat wcześniej mieli diamentowe gody. Pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/) pobłogosławił ich wtedy w domu. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RSSVOYIA74FVFR6RNJN6QFWYT5XNVO4Q?issuepage=7)
+28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie. Dziesięć lat wcześniej mieli diamentowe gody. Pastor Müller z Lędyczka pobłogosławił ich wtedy w domu. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RSSVOYIA74FVFR6RNJN6QFWYT5XNVO4Q?issuepage=7)
 
 O siedemdziesiątej rocznicy pisały też gazety na zachodzie Niemiec. Jedna nazwała Schewego właścicielem cegielni, młyna i majątku w pobliskim Buschkrug. On był w dziewięćdziesiątym drugim roku życia, ona w osiemdziesiątym ósmym. Życzenia przysłał też prezydent Niemiec Paul von Hindenburg. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) Gazeta z Dortmundu dodała, że napisał je własną ręką. Jubilaci mieli czternaścioro dzieci oraz 38 wnuków i prawnuków. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PN3RE4AK2CF5WX5HDUV7MLYCQ4BSWU7Q?issuepage=10)
 
@@ -316,6 +322,10 @@ W 1945 roku wielka droga stała się celem armii. 27 lutego amerykańska gazet
 
 ## 1945–1989 · Osiem wsi pod jednym adresem
 
+### Piotrowice
+
+Krótko po wojnie wieś nazywała się Piotrowice. Tak przetłumaczono Peterswalde, bo Peter to po polsku Piotr. Pod tą nazwą jest w marcu 1947 roku na liście niemieckich firm, które przechodziły na własność państwa. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Przy głównej szosie stała stacja benzynowa Adolfa Dorna. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) W maju na urzędowej liście nazw były już Cierznie. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
+
 ### Starosta w drugi czwartek
 
 Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina). Należało do niej osiem miejscowości, między innymi [Bińcze](https://adamzorib.github.io/bincze/), [Domisław](https://adamzorib.github.io/domislaw/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), [Sokole](https://adamzorib.github.io/sokole/) i [Sierpowo](https://adamzorib.github.io/sierpowo/). [39](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W drugi czwartek miesiąca o dziesiątej przyjmował tu starosta. [40](https://polona.pl/preview/3ba56bba-fc38-41ef-a378-38fcbcb59966) W 1954 roku z gminy została [gromada](https://adamzorib.github.io/czarne/slownik.html#gromada) z trzema wsiami, a z końcem 1961 roku i ją zniesiono. Od tej pory Cierznie należą do Debrzna. [42](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [43](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
@@ -323,6 +333,16 @@ Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/sl
 ### Trzy narody w jednej wsi
 
 14 września 1947 roku policzono rodziny. W Cierzniach mieszkały 88 polskich i 44 ukraińskie. Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Co trzecia rodzina we wsi była więc ukraińska. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Zostali też niektórzy Niemcy. Mieli własny zbór ewangelicki, na który władze po cichu przymykały oko. Zniknął, gdy w latach 1957–1959 jego ludzie wyjechali do rodzin w Niemczech. [70](https://polona.pl/preview/fd35474e-93be-41df-8ff0-12ce84e9f828)
+
+### Dwa dzwony
+
+W 1948 roku urzędnicy pisali o dwóch poniemieckich dzwonach z kościoła w Cierzniach. W lipcu starosta podał, że jeden ma zostać tutaj, a drugi dostanie [Bińcze](https://adamzorib.github.io/bincze/). Pismo z sierpnia mówi już, że oba należą się Cierzniom, ale jeden wisi w Bińczu. Znamy te listy tylko ze streszczenia. [144](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) Czy dzwon wrócił, nie wiemy.
+
+### Litera „g” jak gęś
+
+Jesienią 1950 roku dorośli z Cierzni wrócili do szkolnych ławek. Kto miał od 16 do 60 lat i nie umiał czytać, musiał chodzić na kurs. Lekcje były wieczorem, trzy razy w tygodniu po trzy godziny, od listopada do końca marca. Uczyło się ponad pięćdziesiąt osób. [145](https://doi.org/10.18778/1506-6541.13.14)
+
+Po latach opisał to nauczyciel Józef Pożoga. Sześć osób wstydziło się przyznać, że nie umie czytać. Mężczyzna około sześćdziesiątki nie mógł zapamiętać litery „g”. Nauczyciel zapytał go więc, czy ma gęsi. Miał duże stado. Potem przez dwa tygodnie na literę „g” mówił „gęś”. Na kurs chodziło też czworo Niemców, którzy zostali na swoich gospodarstwach. Czytać umieli, ale nie po polsku. [145](https://doi.org/10.18778/1506-6541.13.14)
 
 ### Chata z podcieniem
 
@@ -440,6 +460,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1888** — Znika wdowa Gohr. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571)
 
+**24 I 1889** — Rolnicy z Cierzni, Lędyczka i Prusinowa mają razem kupować nawozy. [139](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 **III 1890** — Dwie nagrody dla żandarma Kleina. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531)
 
 **X 1891** — Gazeta pisze o maszynie Bathkego do kopania ziemniaków. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_237_245813/page/n1)
@@ -480,9 +502,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 II 1945** — Wieś zajmuje Armia Czerwona. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
+**29 III 1947** — W urzędowym druku wieś nazywa się Piotrowice. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
+
 **14 IX 1947** — 88 rodzin polskich i 44 ukraińskie. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **1948** — Cierznie są siedzibą gminy. [39](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
+
+**XI 1950** — Zaczyna się kurs czytania i pisania dla dorosłych. [145](https://doi.org/10.18778/1506-6541.13.14)
 
 **13 V 1955** — Chata z podcieniem zostaje zabytkiem. [67](https://zabytek.pl/pl/obiekty/g-217886/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.371222/1)
 
@@ -530,7 +556,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1910 | 643 | 100 domów. 567 ewangelików, 70 katolików, 4 Żydów. [34](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 642 | Spis powszechny. Cała gmina. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1933 | 632 | Spis powszechny. Cała gmina. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 609 | 147 gospodarstw domowych. [64](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) Inny wykaz podaje 611 osób. [75](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 132 rodziny | 88 polskich i 44 ukraińskie. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2002 | 234 | Spis powszechny. [76](https://www.polskawliczbach.pl/wies_Cierznie) |
 | 2021 | 190 | Wieś. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) |
@@ -819,7 +845,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Gromada Cierznie zniesiona, wieś w gromadzie Debrzno. — Tekst rozpoznany maszynowo · XII 2026
 
 44. [Głos Koszaliński nr 129, 31 V 1965](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65851) · PL  
-   Kwiaty dla najstarszej wyborczyni w Cierzniach. — Tekst rozpoznany maszynowo · XII 2026
+   Kwiaty dla tych, którzy głosowali jako pierwsi. W Cierzniach dostała je Katarzyna Łukasz. — Tekst rozpoznany maszynowo · XII 2026
 
 45. [Głos Koszaliński nr 6, I 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69537) · PL  
    Ośrodek zdrowia w Cierzniach jedyną budową ze środków państwowych w województwie w 1969 r. — Tekst rozpoznany maszynowo · XII 2026
@@ -1102,6 +1128,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Deutscher Reichsanzeiger, 12 XI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) · DE  
    S. 27, rejestr spółdzielni sądu w Debrznie, 6 XI 1900: sprawy rozwiązanej kasy zamykają Carl Wittmann z Rozworów i Louis Eichholz z Cierzni. — Odczyt ze skanu · XII 2026
+
+139. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w czwartym Lędyczek, Cierznie i Prusinowo. — Odczyt ze skanu · XII 2026
+
+140. [„Der Gesellige”, Grudziądz, nr 145, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_145_260252/page/n4) · DE  
+   Wiadomość z Landeck z 22 czerwca: zamieszki przeciw Żydom i żandarm z Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) · PL  
+   Poz. 35, s. 185, nr 4810: stacja benzynowa Adolfa Dorna, „Piotrowice, pow. Człuchów, przy głównej szosie”. — Odczyt ze skanu · XII 2026
+
+142. [Szczeciński Dziennik Wojewódzki, nr 6, 29 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) · PL  
+   Poz. 35, s. 222: gmina Peterswalde po polsku jako „gm. Piotrowice”. — Odczyt ze skanu · XII 2026
+
+143. [Szczeciński Dziennik Wojewódzki, nr 8, 27 V 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) · PL  
+   Urzędowy wykaz nazw miejscowości, wśród nich Cierznie. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Atlas poewangelicku.pl, Bińcze (kopia z 14 XII 2026)](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) · DE  
+   Streszcza pisma urzędów z 8 VII i 31 VIII 1948 o dwóch dzwonach z Cierzni. Opracowanie, nie same dokumenty. — Sprawdzono ze źródłem · XII 2026
+
+145. [J. Pożoga, Kursy dla analfabetów, „Zeszyty Wiejskie” 13, 2008](https://doi.org/10.18778/1506-6541.13.14) · PL  
+   S. 242–244: wspomnienie nauczyciela o kursie w Cierzniach. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
