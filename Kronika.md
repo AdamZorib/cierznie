@@ -547,7 +547,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1823 | 290 | 275 we wsi, 7 w młynie, 8 w leśniczówce. [58](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) |
-| przed 1867 | 678 | Sama wieś, 81 domów. 601 ewangelików, 77 katolików. Druk z 1868 roku. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
+| 1864 | 678 | Sama wieś, 81 domów. 601 ewangelików, 77 katolików. Druk z 1868 roku. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) |
 | 1867 | 754 | Spis powszechny. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 729 | 90 domów. 652 ewangelików, 69 katolików, 8 Żydów. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 709 | 91 domów. 636 ewangelików, 62 katolików, 11 Żydów. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
