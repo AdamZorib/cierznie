@@ -144,17 +144,17 @@ Zapytano ją, po co taka ciężka droga. Odpowiedziała, że bez sakramentów um
 
 Wiadomość w bawarskiej gazecie. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
-### Wdowa Gohr
-
-Karoline Gohr miała około sześćdziesięciu lat i mieszkała u zięcia. Musiał ją utrzymywać i płacić jej 80 marek rocznie. Były o to kłótnie i procesy. Bała się go tak bardzo, że nocowała u innej kobiety. Pod koniec lutego 1888 roku rano poszła wydoić krowę i nikt jej już nie zobaczył. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571) [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497)
-
-Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie dał za wygraną. Przez krewnych dotarł aż do ministra w Berlinie. Ten przysłał jednego z najlepszych komisarzy, a on po niecałej dobie aresztował zięcia. [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497) Zięć przyznał się do morderstwa. Sąd w Chojnicach skazał go na śmierć, a jego żonę na trzy lata ciężkiego więzienia. [56](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) [57](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_147_153725/page/n1/mode/1up)
-
 ### Białe grzybienie
 
 12 sierpnia 1887 roku przyjechał do wsi botanik Robert Caspary. Przez następne dni chodził stąd nad okoliczne jeziora. W stawie przy młynie znalazł grzybienie białe, zwane też liliami wodnymi. A na murze przy kościele paprotkę. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 Cztery lata później opisano strugę, która poruszała tutejszy młyn. Jesienią pstrągi wpływały do niej ze Szczyry i dochodziły aż do karczmy Buschkrug. Były w niej też brzany, ale ludzie ich nie lubili, bo miały być trujące. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+### Wdowa Gohr
+
+Karoline Gohr miała około sześćdziesięciu lat i mieszkała u zięcia. Musiał ją utrzymywać i płacić jej 80 marek rocznie. Były o to kłótnie i procesy. Bała się go tak bardzo, że nocowała u innej kobiety. Pod koniec lutego 1888 roku rano poszła wydoić krowę i nikt jej już nie zobaczył. [55](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571) [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497)
+
+Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie dał za wygraną. Przez krewnych dotarł aż do ministra w Berlinie. Ten przysłał jednego z najlepszych komisarzy, a on po niecałej dobie aresztował zięcia. [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497) Zięć przyznał się do morderstwa. Sąd w Chojnicach skazał go na śmierć, a jego żonę na trzy lata ciężkiego więzienia. [56](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) [57](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_147_153725/page/n1/mode/1up)
 
 ### Nagroda dla żandarma
 
@@ -272,13 +272,13 @@ Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/sl
 
 14 września 1947 roku policzono rodziny. W Cierzniach mieszkały 88 polskich i 44 ukraińskie. Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Co trzecia rodzina we wsi była więc ukraińska. [41](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Zostali też niektórzy Niemcy. Mieli własny zbór ewangelicki, na który władze po cichu przymykały oko. Zniknął, gdy w latach 1957–1959 jego ludzie wyjechali do rodzin w Niemczech. [70](https://polona.pl/preview/fd35474e-93be-41df-8ff0-12ce84e9f828)
 
-### Drugi taki most
-
-Około 1960 roku na szosie koło Cierzni zbudowano most nad rzeką Chrząstową. Położono go na betonowych belkach nowego typu. Takie mosty powstały wtedy tylko dwa. Pierwszy stanął koło wsi Kujan i od niej belki nazwano „kujanami”. [71](https://polona.pl/preview/3734ff80-ce01-46dd-ac8e-9d282f318ba4)
-
 ### Chata z podcieniem
 
 Na zachodnim skraju wsi stoi dom z końca XVIII wieku. Od szczytu ma podcień, czyli ganek z trzema drewnianymi łukami na słupach. W środku była kiedyś czarna kuchnia, bez okna, z otwartym ogniem. Od 1955 roku dom jest zabytkiem. [67](https://zabytek.pl/pl/obiekty/g-217886/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.371222/1) Jak wygląda dzisiaj, nie sprawdziliśmy.
+
+### Drugi taki most
+
+Około 1960 roku na szosie koło Cierzni zbudowano most nad rzeką Chrząstową. Położono go na betonowych belkach nowego typu. Takie mosty powstały wtedy tylko dwa. Pierwszy stanął koło wsi Kujan i od niej belki nazwano „kujanami”. [71](https://polona.pl/preview/3734ff80-ce01-46dd-ac8e-9d282f318ba4)
 
 ### Kwiaty i lekarz
 
