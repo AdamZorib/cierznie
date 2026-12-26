@@ -300,7 +300,7 @@ O siedemdziesiątej rocznicy pisały też gazety na zachodzie Niemiec. Jedna na
 
 Notatka z berlińskiego pisma „Ostland”. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up)
 
-W 1914 roku telefon we wsi miał C. Schewe, właściciel majątku. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) To najpewniej ten sam Carl. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4)
+W 1914 roku telefon we wsi miał C. Schewe, właściciel majątku. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) To najpewniej ten sam Carl. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) Jego cegielnię sąd w Debrznie wpisał do rejestru 27 listopada 1905 roku. Nazywała się „Ringofenziegelei C. Schewe”, czyli cegielnia z piecem kręgowym. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31)
 
 ### Droga na pierwszej stronie
 
@@ -441,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1903** — Piekarz Karl Baumann dostaje medal za ratowanie życia. [132](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_031_164122/page/n1)
 
 **1904** — Książka nauczyciela Krausego o zwyczajach. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783)
+
+**27 XI 1905** — Sąd wpisuje do rejestru cegielnię Carla Schewego. [133](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31)
 
 **1914** — Centrala z piętnastoma numerami. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
@@ -1042,7 +1044,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 10: siedemdziesiąta rocznica ślubu w Peterswalde, powiat Człuchów, bez nazwisk. — Tekst rozpoznany maszynowo · XII 2026
 
 123. [Bünder Tageblatt, 5 I 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) · DE  
-   S. 4, wiadomość z Piły: 70 lat małżeństwa Schewów z Buschkrug, życzenia od Hindenburga. — Tekst rozpoznany maszynowo · XII 2026
+   S. 4, wiadomość z Piły: 70 lat małżeństwa Schewów z Buschkrug, życzenia od Hindenburga. — Odczyt ze skanu · XII 2026
 
 124. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 III 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) · DE  
    S. 28, rejestr handlowy, Debrzno, 18 III: firma „Friedrich Eggebrecht, Mahl- und Schneidemühle Peterswalde” wygasła. — Odczyt ze skanu · XII 2026
@@ -1070,6 +1072,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [„Die Presse”, Toruń, nr 31, 6 II 1903](https://archive.org/details/kpbc.umk.pl.KM_01427_1903_031_164122/page/n1) · DE  
    Medal za ratowanie życia dla piekarza Karla Baumanna — Odczyt ze skanu · XII 2026
+
+133. [Deutscher Reichsanzeiger, 4 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) · DE  
+   S. 31: sąd w Debrznie wpisuje cegielnię Carla Schewego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
