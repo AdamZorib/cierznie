@@ -194,6 +194,8 @@ Friedrich Schultz z Cierzni zdał maturę w Chojnicach w 1865 roku. Zapisał
 
 O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) W 1907 roku awansował na radcę i odtąd nadzorował lasy koło Kwidzyna i Wałcza. Zmarł 9 marca 1917 roku. [93](https://archive.org/details/deutsche-forst-zeitung-32) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w [Debrznie](https://adamzorib.github.io/debrzno/), a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
 
+W lutym 1913 roku Bettin z Cierzni skończył katolickie seminarium nauczycielskie w Toruniu. Egzamin zdawały 32 osoby, zdało trzydzieści. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_041_168287/page/n6) Czy potem uczył i gdzie, nie wiemy.
+
 ### Centrala z jednym abonentem
 
 W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Trzy lata później można już było stąd zadzwonić, na przykład do Debrzna. Płaciło się na poczcie: 25 fenigów za trzy minuty i drugie tyle za przywołanie rozmówcy do aparatu. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
@@ -708,7 +710,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 29, nr 1024–1026: wieś 275 dusz, młyn 7, królewska leśniczówka 8; na miejscu „Postwärterey”. — Odczyt ze skanu · XII 2026
 
 59. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802: Peterswalde z trąbką pocztową. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802: Peterswalde z trąbką pocztową. — Odczyt ze skanu · XII 2026
 
 60. [Danziger Schulalmanach 1913, nota o książce Krausego](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) · DE  
    Nota: R. Krause, Sitten, Gebräuche und Aberglauben in Westpreußen, 1904; autor zmarły, Hauptlehrer w Peterswalde, Kr. Schlochau. — Tekst rozpoznany maszynowo · XII 2026
@@ -829,6 +831,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Der Gesellige”, Grudziądz, nr 271, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 16 listopada: koniec wspólnej kasy — Odczyt ze skanu · XII 2026
+
+100. [„Die Presse”, Toruń, nr 41, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_041_168287/page/n6) · DE  
+   Egzamin w katolickim seminarium nauczycielskim w Toruniu, luty 1913 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
