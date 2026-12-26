@@ -302,7 +302,7 @@ Została jeszcze licytacja. Sąd wyznaczył ją na 28 lutego 1930 roku, na dzie
 
 Początek ogłoszenia o licytacji młyna w Cierzniach i ziemi w Rozworach, berlińska gazeta z 15 listopada 1929 roku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10)
 
-W marcu 1937 roku sąd wykreślił z rejestru firmę „Friedrich Eggebrecht”, młyn i tartak w Cierzniach. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) Czy młyn przestał wtedy działać, nie wiemy.
+W marcu 1937 roku sąd wykreślił z rejestru firmę „Friedrich Eggebrecht”, młyn i tartak w Cierzniach. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) Czy młyn przestał wtedy działać, nie wiemy. Dziesięć lat później był na wykazie przedsiębiorstw, które przejmowało państwo. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 ### Siedemdziesiąt lat razem
 
@@ -325,6 +325,8 @@ W 1945 roku wielka droga stała się celem armii. 27 lutego amerykańska gazet
 ### Piotrowice
 
 Krótko po wojnie wieś nazywała się Piotrowice. Tak przetłumaczono Peterswalde, bo Peter to po polsku Piotr. Pod tą nazwą jest w marcu 1947 roku na liście niemieckich firm, które przechodziły na własność państwa. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up) Przy głównej szosie stała stacja benzynowa Adolfa Dorna. [141](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n12/mode/1up) W maju na urzędowej liście nazw były już Cierznie. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
+
+Na wykazie z połowy marca jest też młyn w Piotrowicach. Jako właściciela podano „Egebrechta Arthura”. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Artur Eggebrecht, któremu w 1930 roku groziła licytacja. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) Młyn w Buszkowie miał Wilhelm Schewe. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Buszkowo to najpewniej dawny Buschkrug, gdzie majątek z młynem miał Carl Schewe. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) W Piotrowicach zapisano jeszcze dwie cegielnie, bez nazwisk. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
 ### Starosta w drugi czwartek
 
@@ -1149,6 +1151,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 145. [J. Pożoga, Kursy dla analfabetów, „Zeszyty Wiejskie” 13, 2008](https://doi.org/10.18778/1506-6541.13.14) · PL  
    S. 242–244: wspomnienie nauczyciela o kursie w Cierzniach. — Sprawdzono ze źródłem · XII 2026
+
+146. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
+   Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4159 i 4160: młyny, Piotrowice, Egebrecht Arthur, i Buszkowo, Schewe Wilhelm; s. 123, nr 3008 i 3009: dwie cegielnie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
