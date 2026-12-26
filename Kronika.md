@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Siedemdziesiąt jeden łanów
 
-Cierznie leżą przy szosie nr 22. Kiedyś była to wielka droga z Berlina do Królewca. Do 1945 roku wieś nazywała się Peterswalde, co znaczy „las Piotra”. [1](https://pl.wikipedia.org/wiki/Cierznie) Kim był Piotr? Chyba wiemy.
+Cierznie leżą przy szosie nr 22. Kiedyś była to wielka droga z Berlina do Królewca. Do 1945 roku wieś nazywała się Peterswalde, co znaczy „las Piotra”. [1](https://pl.wikipedia.org/wiki/Cierznie)
 
 ### Sołtys Piotr
 
@@ -78,7 +78,7 @@ Zdjęcie: Andrzej Remus, CC BY-SA 3.0 PL, Wikimedia Commons. [70](https://common
 
 ### Konie na zmianę
 
-Około 1800 roku kartograf narysował przy wsi małą trąbkę. Znaczyła: tu jest poczta. [60](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Najbliższe stacje były w Jastrowiu i w Człuchowie, każda o jakieś trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila). [14](https://www.digitale-sammlungen.de/de/view/bsb10015071?page=92) W Cierzniach zmieniano konie, jedzono i spano. W 1823 roku we wsi mieszkało 275 osób. [59](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=37) Angielski przewodnik z 1842 roku wymieniał Peterswalde na trasie z Berlina do Królewca. [19](https://www.digitale-sammlungen.de/de/view/bsb10469923?page=450)
+Około 1800 roku kartograf narysował przy wsi małą trąbkę. Znaczyła: tu jest poczta. [60](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Najbliższe stacje były w Jastrowiu i w Człuchowie, każda o jakieś trzy [mile](https://adamzorib.github.io/czarne/slownik.html#mila). [14](https://www.digitale-sammlungen.de/de/view/bsb10015071?page=92) W Cierzniach zmieniano konie, jedzono i spano. Angielski przewodnik z 1842 roku wymieniał Peterswalde na trasie z Berlina do Królewca. [19](https://www.digitale-sammlungen.de/de/view/bsb10469923?page=450)
 
 ![Trąbka nad nazwą wsi](assets/mapa1800.webp)
 
@@ -104,7 +104,7 @@ W maju 1830 roku nocował tu generał Gregor von Berg z rosyjskiej armii. Jec
 
 ### Wdowa sprzedaje młyn
 
-Młynarze zmieniali się dalej. W 1836 roku wdowa Agatha Müller ogłosiła, że sprzeda młyn wodny z dwoma kamieniami, tartak i dziewięć mórg pola. Termin wyznaczyła na poniedziałek 19 grudnia. [17](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=840)
+W 1836 roku wdowa Agatha Müller ogłosiła, że sprzeda młyn wodny z dwoma kamieniami, tartak i dziewięć mórg pola. Termin wyznaczyła na poniedziałek 19 grudnia. [17](https://www.digitale-sammlungen.de/de/view/bsb10014908?page=840)
 
 ### Owoce na licytacji
 
@@ -112,7 +112,7 @@ Za przejazd szosą płacono. 15 lipca 1839 roku w punkcie, gdzie zbierano opł
 
 ### Nauczyciel Wedell
 
-26 stycznia 1841 roku Bodo Wedell dostał w Cierzniach posadę nauczyciela, na razie na trzy lata. [130](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n322/mode/1up) Już 12 sierpnia zatwierdzono go na stałe. [131](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) Siedem lat później podpisał list do berlińskich gazet, o którym mowa niżej. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
+26 stycznia 1841 roku Bodo Wedell dostał w Cierzniach posadę nauczyciela, na razie na trzy lata. [130](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n322/mode/1up) Już 12 sierpnia zatwierdzono go na stałe. [131](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n850/mode/1up) Siedem lat później podpisał list do berlińskich gazet. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
 ### List do gazety
 
@@ -130,7 +130,7 @@ We wrześniu 1867 roku majątek w Cierzniach był na sprzedaż. Miał 1700 mó
 
 ### Wieś rośnie
 
-W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
+W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Najwięcej w dziejach wsi, 761, naliczono w 1895 roku. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
 
 ## 1871–1945 · Ludzie, o których pisały gazety
 
@@ -167,6 +167,10 @@ Latem 1882 roku powiat szukał firmy, która zbuduje szosę z [Czarnego](https:
 12 sierpnia 1887 roku przyjechał do wsi botanik Robert Caspary. Przez następne dni chodził stąd nad okoliczne jeziora. W stawie przy młynie znalazł grzybienie białe, zwane też liliami wodnymi. A na murze przy kościele paprotkę. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 Cztery lata później opisano strugę, która poruszała tutejszy młyn. Jesienią pstrągi wpływały do niej ze Szczyry i dochodziły aż do karczmy Buschkrug. Były w niej też brzany, ale ludzie ich nie lubili, bo miały być trujące. [79](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+### Wedell i Schmeling
+
+W 1887 roku 130 dzieci uczyli w Cierzniach Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) Wedell od dwóch lat miał państwowe odznaczenie. [95](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252)
 
 ### Wdowa Gohr
 
@@ -206,7 +210,7 @@ Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Cz
 
 ### Rybie głowy pod stołem
 
-W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. Wedell od dwóch lat miał państwowe odznaczenie. [95](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) W pobliskim Schönwerder, dziś Skowarnkach, uczył wtedy Robert Krause. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
+W 1887 roku w pobliskim Schönwerder, dziś Skowarnkach, uczył Robert Krause. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [61](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [62](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [63](https://archive.org/details/goldenboughstudy07fraz)
 
@@ -252,13 +256,11 @@ W lutym 1913 roku Bettin z Cierzni skończył katolickie seminarium nauczycie
 
 ### Centrala z jednym abonentem
 
-W 1895 roku wieś miała najwięcej mieszkańców w swoich dziejach, 761. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) Trzy lata później można już było stąd zadzwonić, na przykład do Debrzna. Płaciło się na poczcie: 25 fenigów za trzy minuty i drugie tyle za przywołanie rozmówcy do aparatu. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+W 1898 roku można już było stąd zadzwonić, na przykład do Debrzna. Płaciło się na poczcie: 25 fenigów za trzy minuty i drugie tyle za przywołanie rozmówcy do aparatu. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) W 1914 roku działała tu centrala telefoniczna. Obsługiwała piętnaście numerów, ale z samych Cierzni był chyba tylko jeden, pana Schewe. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ![Piętnaście telefonów](assets/telefony1914.webp)
 
 Centrala w Cierzniach. Prawie wszystkie numery są z sąsiednich wsi. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
-
-W 1927 roku do szkoły chodziło 80 dzieci, równo tylu chłopców, co dziewczynek. [64](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### List z Syberii
 
@@ -280,7 +282,7 @@ Karl Erdmann był na listach trzy razy. W styczniu 1917 i w styczniu 1918 ro
 
 ### Nowa kasa
 
-W marcu 1920 roku Cierznie dostały własną kasę oszczędności i pożyczek. Jej członkowie mieli też razem kupować to, czego potrzebowali w gospodarstwach. W zarządzie zasiedli właściciel młyna Arthur Eggebrecht, żandarm Franz Bark, karczmarz Richard Schewe oraz dwaj właściciele ziemscy, Hermann Lemke i Robert Bettin. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
+W marcu 1920 roku Cierznie dostały własną kasę oszczędności i pożyczek. Jej członkowie mieli też razem kupować to, czego potrzebowali w gospodarstwach. W zarządzie zasiedli właściciel młyna Artur Eggebrecht, żandarm Franz Bark, karczmarz Richard Schewe oraz dwaj właściciele ziemscy, Hermann Lemke i Robert Bettin. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
 
 ### Batalion saperów
 
@@ -291,6 +293,10 @@ W czerwcu 1920 roku w Cierzniach stał 9. batalion saperów niemieckiego wojs
 W lutym 1927 roku gazeta z Harburga napisała o Johannie Londbergu z Cierzni. Żył z renty i skończył właśnie 102 lata. Był w dobrej formie. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2)
 
 Berlińska gazeta „Vorwärts” podała więcej. Według niej urodził się 3 lutego 1825 roku w [Debrznie](https://adamzorib.github.io/debrzno/). Był kiedyś pasterzem. W wieku 102 lat czytał gazetę bez okularów. Dziennik nazwał go najstarszym mieszkańcem prowincji. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIUKXORXAKGBYWT4LSYBLWGLBTGIXSQC?issuepage=7)
+
+### Osiemdziesięcioro dzieci
+
+W 1927 roku do szkoły w Cierzniach chodziło 80 dzieci, równo tylu chłopców, co dziewczynek. [64](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### Młyn na licytację
 
@@ -316,9 +322,9 @@ Notatka z berlińskiego pisma „Ostland”. [90](https://archive.org/details/d
 
 W 1914 roku telefon we wsi miał C. Schewe, właściciel majątku. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) To najpewniej ten sam Carl. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) Jego cegielnię sąd w Debrznie wpisał do rejestru 27 listopada 1905 roku. Nazywała się „Ringofenziegelei C. Schewe”, czyli cegielnia z piecem kręgowym. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31)
 
-### Droga na pierwszej stronie
+### Front
 
-W 1945 roku wielka droga stała się celem armii. 27 lutego amerykańska gazeta wojskowa „Stars and Stripes” napisała, że zajęcie [Barkowa](https://adamzorib.github.io/barkowo/) i Peterswalde przecięło szosę z Gdańska do Kostrzyna. [39](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Radziecka kawaleria była w tej okolicy już 30 stycznia. Wykaz w późniejszej gazecie podaje, że wieś zdobyto 24 lutego. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Amerykańska gazeta pisała o 25 lutego. [39](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196) Tego dnia zajęcie wsi ogłosiła Moskwa, [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) więc prawdziwa jest najpewniej data o dzień wcześniejsza.
+Radziecka kawaleria była w tej okolicy już 30 stycznia 1945 roku. Wykaz w późniejszej gazecie podaje, że wieś zdobyto 24 lutego. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Dzień później ogłosiła to Moskwa. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) 27 lutego amerykańska gazeta wojskowa „Stars and Stripes” napisała, że zajęcie [Barkowa](https://adamzorib.github.io/barkowo/) i Peterswalde przecięło szosę z Gdańska do Kostrzyna. Podała datę 25 lutego, najpewniej o dzień za późną. [39](https://archive.org/details/sim_stars-and-stripes_1945-02-27_1_196)
 
 ## 1945–1989 · Osiem wsi pod jednym adresem
 
@@ -328,13 +334,13 @@ Krótko po wojnie wieś nazywała się Piotrowice. Tak przetłumaczono Peterswal
 
 Na wykazie z połowy marca jest też młyn w Piotrowicach. Jako właściciela podano „Egebrechta Arthura”. [147](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) To najpewniej Artur Eggebrecht, któremu w 1930 roku groziła licytacja. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) Młyn w Buszkowie miał Wilhelm Schewe. [147](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) Buszkowo to najpewniej dawny Buschkrug, gdzie majątek z młynem miał Carl Schewe. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) W Piotrowicach zapisano jeszcze dwie cegielnie, bez nazwisk. [147](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up)
 
-### Starosta w drugi czwartek
-
-Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina). Należało do niej osiem miejscowości, między innymi [Bińcze](https://adamzorib.github.io/bincze/), [Domisław](https://adamzorib.github.io/domislaw/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), [Sokole](https://adamzorib.github.io/sokole/) i [Sierpowo](https://adamzorib.github.io/sierpowo/). [40](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W drugi czwartek miesiąca o dziesiątej przyjmował tu starosta. [41](https://polona.pl/preview/3ba56bba-fc38-41ef-a378-38fcbcb59966) W 1954 roku z gminy została [gromada](https://adamzorib.github.io/czarne/slownik.html#gromada) z trzema wsiami, a z końcem 1961 roku i ją zniesiono. Od tej pory Cierznie należą do Debrzna. [43](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [44](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
-
 ### Trzy narody w jednej wsi
 
 14 września 1947 roku policzono rodziny. W Cierzniach mieszkały 88 polskich i 44 ukraińskie. Ukraińców przywieziono tu przymusowo w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). Co trzecia rodzina we wsi była więc ukraińska. [42](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Zostali też niektórzy Niemcy. Mieli własny zbór ewangelicki, na który władze po cichu przymykały oko. Zniknął, gdy w latach 1957–1959 jego ludzie wyjechali do rodzin w Niemczech. [71](https://polona.pl/preview/fd35474e-93be-41df-8ff0-12ce84e9f828)
+
+### Siedziba gminy
+
+Po wojnie Cierznie były siedzibą [gminy](https://adamzorib.github.io/czarne/slownik.html#gmina). Należało do niej osiem miejscowości, między innymi [Bińcze](https://adamzorib.github.io/bincze/), [Domisław](https://adamzorib.github.io/domislaw/), [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), [Sokole](https://adamzorib.github.io/sokole/) i [Sierpowo](https://adamzorib.github.io/sierpowo/). [40](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) W drugi czwartek miesiąca o dziesiątej przyjmował tu starosta. [41](https://polona.pl/preview/3ba56bba-fc38-41ef-a378-38fcbcb59966) W 1954 roku z gminy została [gromada](https://adamzorib.github.io/czarne/slownik.html#gromada) z trzema wsiami, a z końcem 1961 roku i ją zniesiono. Od tej pory Cierznie należą do Debrzna. [43](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) [44](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
 ### Dwa dzwony
 
@@ -362,7 +368,7 @@ W dniu wyborów w 1965 roku kwiaty dostawał ten, kto głosował pierwszy. W�
 
 W 1977 roku ukraińskie towarzystwo z Koszalina poprosiło, żeby dzieci mogły się tu uczyć ukraińskiego. Nauczyciele byli, dzieci też. 22 października dyrektor szkoły w Debrznie odmówił. Tłumaczył, że wtedy trzeba by zamknąć takie lekcje w Uniechowie. [66](https://polona.pl/preview/2d2e5d82-b72a-46cb-b8d3-87606bc9559f)
 
-### Przez Czarne
+### Zerwane telefony
 
 Jesienią 1981 roku wichura zerwała linie telefoniczne. Kto chciał zadzwonić z Cierzni, musiał łączyć się przez [Czarne](https://adamzorib.github.io/czarne/miasto/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
@@ -386,6 +392,10 @@ Elektrownia nie powstała. Jesienią 2008 roku teren Zielonego Parku nadal sta�
 
 Pod koniec 2009 roku gazeta opisała jeszcze jeden plan. Firma ze Słupska chciała postawić wiatraki koło Cierzni, [Strzeczony](https://adamzorib.github.io/strzeczona/) i [Słupi](https://adamzorib.github.io/slupia/). Mogło ich być razem nawet pięćdziesiąt, każdy wysoki na sto metrów. Radni wpisali te miejsca do planu gminy. Brakowało jeszcze zgody na podłączenie do sieci. Gazeta pisała, że pierwsze mogą stanąć w 2012 roku. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) Czy stanęły, nie ustaliliśmy.
 
+### Popsute telewizory i zalana droga
+
+30 maja 2004 roku w sieci było za duże napięcie. We wsi popaliły się telewizory i skrzynki telefoniczne. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) W lipcu 2005 roku gazeta opisała zabawę dla dzieci, w czasie której prąd wyłączono na kilkanaście minut. Dzieciom to nie przeszkodziło. Robiły mumie z papieru toaletowego. Za rzut beretem w środek skakanki dostawały loda. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) W grudniu 2007 roku woda i błoto zalewały drogę, bo nikt od lat nie czyścił rowów. Członek rady sołeckiej żartował, że burmistrz powinien dać wszystkim pod choinkę kalosze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
 ### Sztuka o wódce
 
 Na początku 2005 roku oficjalnie otwarto we wsi świetlicę po remoncie. Kosztował około 70 tysięcy złotych. Mieszkańcy używali jej już od kilku miesięcy. Były tu nawet gminne dożynki. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
@@ -393,10 +403,6 @@ Na początku 2005 roku oficjalnie otwarto we wsi świetlicę po remoncie. Koszt
 W maju 2005 roku dzieci ze świetlicy w Cierzniach zagrały w Debrznie dwa przedstawienia. Jedno było o Konstytucji 3 maja. Drugie miało tytuł „Nieszczęśliwe skutki wychodzą z wódki”. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
 We wrześniu 2007 roku wieniec z Cierzni uznano za najładniejszy na dożynkach gminy w [Debrznie](https://adamzorib.github.io/debrzno/). [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
-
-### Prąd, który palił telewizory
-
-30 maja 2004 roku w sieci było za duże napięcie. We wsi popaliły się telewizory i skrzynki telefoniczne. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) W lipcu 2005 roku gazeta opisała zabawę dla dzieci, w czasie której prąd wyłączono na kilkanaście minut. Dzieciom to nie przeszkodziło. Robiły mumie z papieru toaletowego. Za rzut beretem w środek skakanki dostawały loda. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) W grudniu 2007 roku woda i błoto zalewały drogę, bo nikt od lat nie czyścił rowów. Członek rady sołeckiej żartował, że burmistrz powinien dać wszystkim pod choinkę kalosze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
 
 ### Pierwsza była koza
 
@@ -412,7 +418,7 @@ Najpierw próbowali wyciągnąć ją linami, ale była za ciężka. Wrzucili wi�
 
 ### Dziś
 
-W 2021 roku w Cierzniach mieszkało 190 osób. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) Kościół w kratę stoi pośrodku wsi, obok drewnianej dzwonnicy. Odpust jest 29 czerwca, w dzień świętych Piotra i Pawła. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Piotr jest więc tutaj nadal.
+W 2021 roku w Cierzniach mieszkało 190 osób. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) Kościół w kratę stoi pośrodku wsi, obok drewnianej dzwonnicy. Odpust jest 29 czerwca, w dzień świętych Piotra i Pawła. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
 
 ## Kalendarium
 
@@ -476,13 +482,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 I 1889** — Rolnicy z Cierzni, Lędyczka i Prusinowa mają razem kupować nawozy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
-**III 1890** — Dwie nagrody dla żandarma Kleina. [93](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531)
-
 **X 1891** — Gazeta pisze o maszynie Bathkego do kopania ziemniaków. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_237_245813/page/n1)
 
 **1895** — 761 mieszkańców, najwięcej w dziejach. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **15 VII 1896** — Płonie osiem gospodarstw. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
+
+**V 1900** — Napad na dom i sklep żydowskiego handlarza Lewinskiego. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201)
 
 **18 III 1901** — Grzywna dla gospodarza Bahra za obrazę kapitana, który przewrócił koniem jego żonę. [132](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1)
 
@@ -499,8 +505,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [102](https://doi.org/10.5281/zenodo.18330751)
 
 **11 III 1920** — Statut nowej kasy oszczędności i pożyczek. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
-
-**16 VI 1920** — Batalion saperów pisze z Cierzni list gończy. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3)
 
 **II 1927** — Gazeta pisze o sto drugich urodzinach Johanna Londberga. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2)
 
@@ -524,6 +528,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1950** — Zaczyna się kurs czytania i pisania dla dorosłych. [146](https://doi.org/10.18778/1506-6541.13.14)
 
+**1954** — Koniec gminy. Cierznie są siedzibą gromady. [43](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
+
 **13 V 1955** — Chata z podcieniem zostaje zabytkiem. [68](https://zabytek.pl/pl/obiekty/g-217886/dokumenty/PL.1.9.ZIPOZ.NID_N_22_EN.371222/1)
 
 **ok. 1960** — Jeden z dwóch pierwszych mostów na nowych belkach. [72](https://polona.pl/preview/3734ff80-ce01-46dd-ac8e-9d282f318ba4)
@@ -540,23 +546,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1985** — Budowa wodociągu. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340)
 
+**2003** — Nikt nie chce miejsca w parku przemysłowym w Cierzniach. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74562)
+
 **30 V 2004** — Prąd pali telewizory. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 **Początek 2005** — Oficjalne otwarcie świetlicy. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81768)
 
 **V 2005** — Dzieci grają sztukę o wódce. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
-**VII 2005** — Gazeta opisuje zabawę dla dzieci z przerwą w prądzie. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943)
-
 **10 XI 2005** — Gazeta pyta o elektrownię atomową. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
-
-**VIII 2006** — Gazeta opisuje ogródek pełen gipsowych zwierząt. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 **IX 2007** — Wieniec z Cierzni wygrywa na dożynkach gminy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
 
 **XII 2009** — Gazeta o planie wiatraków koło Cierzni, Strzeczony i Słupi. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
-
-**12 VII 2010** — Myśliwi ratują lochę ze studzienki. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 ## Liczby, nazwy, osoby
 
@@ -673,7 +675,7 @@ Też należało do gminy Cierznie. [40](https://polona.pl/preview/99632b29-96ee-
 
 ### Lędyczek (Landeck)
 
-W 1521 roku mieszkańcy Lędyczka mełli w tutejszym młynie. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Ma [własną kronikę](https://adamzorib.github.io/ledyczek/).
+W 1521 roku mieszkańcy Lędyczka mełli w młynie w Cierzniach. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Ma [własną kronikę](https://adamzorib.github.io/ledyczek/).
 
 ### Barkowo (Barkenfelde)
 
