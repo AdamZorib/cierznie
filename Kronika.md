@@ -396,7 +396,13 @@ We wrześniu 2007 roku wieniec z Cierzni uznano za najładniejszy na dożynkac
 
 ### Prąd, który palił telewizory
 
-30 maja 2004 roku w sieci było za duże napięcie. We wsi popaliły się telewizory i skrzynki telefoniczne. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) W grudniu 2007 roku woda i błoto zalewały drogę, bo nikt od lat nie czyścił rowów. Członek rady sołeckiej żartował, że burmistrz powinien dać wszystkim pod choinkę kalosze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+30 maja 2004 roku w sieci było za duże napięcie. We wsi popaliły się telewizory i skrzynki telefoniczne. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) W lipcu 2005 roku gazeta opisała zabawę dla dzieci, w czasie której prąd wyłączono na kilkanaście minut. Dzieciom to nie przeszkodziło. Robiły mumie z papieru toaletowego. Za rzut beretem w środek skakanki dostawały loda. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) W grudniu 2007 roku woda i błoto zalewały drogę, bo nikt od lat nie czyścił rowów. Członek rady sołeckiej żartował, że burmistrz powinien dać wszystkim pod choinkę kalosze. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274)
+
+### Pierwsza była koza
+
+W sierpniu 2006 roku gazeta opisała ogródek przed jednym z domów w Cierzniach. Stały w nim bociany, zajączki, sarenki i pieski z gipsu albo z żywicy. Zaczęło się około dwóch lat wcześniej na targowisku w Debrznie. Gospodarz zobaczył tam małą kozę z gipsu. „Od razu mi się spodobała”, wspominał. Potem polubili figurki także inni domownicy, zwłaszcza jego ojciec. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+Przy ogródku zatrzymywali się głównie Niemcy, trzy albo cztery razy dziennie. Robili sobie zdjęcia, najczęściej przy bocianach. Gospodarz chwalił swoje figurki. „Te nie wołają jeść”, mówił. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 ### Dziś
 
@@ -534,7 +540,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 2005** — Dzieci grają sztukę o wódce. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781)
 
+**VII 2005** — Gazeta opisuje zabawę dla dzieci z przerwą w prądzie. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943)
+
 **10 XI 2005** — Gazeta pyta o elektrownię atomową. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81965)
+
+**VIII 2006** — Gazeta opisuje ogródek pełen gipsowych zwierząt. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 **IX 2007** — Wieniec z Cierzni wygrywa na dożynkach gminy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
 
@@ -771,7 +781,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 18. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449) · DE  
    Licytacja owoców z drzew przy szosie, w punkcie poboru myta w Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
 
-19. [A Hand-book for Travellers on the Continent (Murray), 1842 (po angielsku)](https://www.digitale-sammlungen.de/de/view/bsb10469923?page=450) · DE  
+19. [A Hand-book for Travellers on the Continent (Murray), 1842 (po angielsku)](https://www.digitale-sammlungen.de/de/view/bsb10469923?page=450) · EN  
    Trasa Berlin–Królewiec: Jastrow, Peterswalde, Schlochau. — Tekst rozpoznany maszynowo · XII 2026
 
 20. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1844](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=158) · DE  
@@ -903,7 +913,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 62. [F. Hempler, Psychologie des Volksglaubens, Królewiec 1930](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) · DE  
    Cytuje Krausego i przy dwóch zwyczajach podaje miejsce: Peterswalde, Kr. Schlochau (s. 13 i 22 u Krausego). — Tekst rozpoznany maszynowo · XII 2026
 
-63. [J. G. Frazer, The Golden Bough, cz. V: Spirits of the Corn and of the Wild, t. 1, 1912 (po angielsku)](https://archive.org/details/goldenboughstudy07fraz) · DE  
+63. [J. G. Frazer, The Golden Bough, cz. V: Spirits of the Corn and of the Wild, t. 1, 1912 (po angielsku)](https://archive.org/details/goldenboughstudy07fraz) · EN  
    S. 225, przypis: Krause, s. 51, przy zwyczaju wiązania powrósłem obcego, który wchodzi na pole w czasie żniw. — Tekst rozpoznany maszynowo · XII 2026
 
 64. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
@@ -1157,6 +1167,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 147. [Szczeciński Dziennik Wojewódzki, nr 5, 15 III 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038538_106406085/page/n59/mode/1up) · PL  
    Poz. 33, wykaz przedsiębiorstw przechodzących na własność Państwa. S. 158, nr 4159 i 4160: młyny, Piotrowice, Egebrecht Arthur, i Buszkowo, Schewe Wilhelm; s. 123, nr 3008 i 3009: dwie cegielnie. — Odczyt ze skanu · XII 2026
+
+148. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81943) · PL  
+   S. 9: „Tak się bawią w gminie Debrzno”, zabawa dla dzieci w Cierzniach. — Tekst rozpoznany maszynowo · XII 2026
+
+149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+   S. 8: „Zoo w ogrodzie. Pierwsza była koza”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
