@@ -208,7 +208,7 @@ W marcu 1901 roku do sejmu w Berlinie trafiła prośba młynarza Neumanna z 
 
 Friedrich Schultz z Cierzni zdał maturę w Chojnicach w 1865 roku. Zapisał, że chce budować. Rok później uczył się pracy na poczcie. [79](https://archive.org/details/kpbc.umk.pl.559_konitz_jahresberichtuber_1865_001_213440/page/n24) [80](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n34)
 
-O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) W 1907 roku awansował na radcę i odtąd nadzorował lasy koło Kwidzyna i Wałcza. Zmarł 9 marca 1917 roku. [93](https://archive.org/details/deutsche-forst-zeitung-32) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w [Debrznie](https://adamzorib.github.io/debrzno/), a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
+O innych wiemy ze spisu, który w 1907 roku wydrukowało gimnazjum w Szczecinku. Wilhelm Alfred Reuter, urodzony w Cierzniach w 1863 roku, był nadleśniczym w Johannisburgu, dzisiejszym Piszu. [81](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n53) W 1907 roku awansował na radcę i odtąd nadzorował lasy koło Kwidzyna i Wałcza. Zmarł 9 marca 1917 roku. [93](https://archive.org/details/deutsche-forst-zeitung-32) Paul Eggebrecht, syn właściciela młyna, skończył najpierw szkołę w Debrznie, a w 1907 roku uczył się na prawnika w Królewcu. [82](https://archive.org/details/kpbc.umk.pl.1771_Preusich_Friedland_Konigliches_Progymnasium_zu_1898_001_243522/page/n11) [83](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n66)
 
 W lutym 1913 roku Bettin z Cierzni skończył katolickie seminarium nauczycielskie w Toruniu. Egzamin zdawały 32 osoby, zdało trzydzieści. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_041_168287/page/n6) Czy potem uczył i gdzie, nie wiemy.
 
@@ -240,23 +240,43 @@ Na listach z 1914 roku: Karl Kromerey. Z 1915 roku: August Westphal, Adolf S
 
 Karl Erdmann był na listach trzy razy. W styczniu 1917 i w styczniu 1918 roku był ranny. W lipcu 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Nowa kasa
+
+W marcu 1920 roku Cierznie dostały własną kasę oszczędności i pożyczek. Jej członkowie mieli też razem kupować to, czego potrzebowali w gospodarstwach. W zarządzie zasiedli właściciel młyna Arthur Eggebrecht, żandarm Franz Bark, karczmarz Richard Schewe oraz dwaj właściciele ziemscy, Hermann Lemke i Robert Bettin. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
+
 ### Batalion saperów
 
 W czerwcu 1920 roku w Cierzniach stał 9. batalion saperów niemieckiego wojska. Kilka tygodni wcześniej pisał jeszcze z [Uniechowa](https://adamzorib.github.io/uniechow/#saperzy1920). 16 czerwca wysłał do gazety w Harburgu, nad Łabą, list gończy za żołnierzem, który uciekł. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) Miał osiemnaście lat. Czy go znaleziono, nie wiemy.
 
 ### Sto dwa lata
 
-W lutym 1927 roku gazeta z Harburga napisała o Johannie Londbergu z Cierzni. Żył z renty i skończył właśnie 102 lata. Był w dobrej formie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2) Jeśli gazeta się nie myliła, urodził się około 1825 roku.
+W lutym 1927 roku gazeta z Harburga napisała o Johannie Londbergu z Cierzni. Żył z renty i skończył właśnie 102 lata. Był w dobrej formie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2)
+
+Berlińska gazeta „Vorwärts” podała więcej. Według niej urodził się 3 lutego 1825 roku w [Debrznie](https://adamzorib.github.io/debrzno/). Był kiedyś pasterzem. W wieku 102 lat czytał gazetę bez okularów. Dziennik nazwał go najstarszym mieszkańcem prowincji. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIUKXORXAKGBYWT4LSYBLWGLBTGIXSQC?issuepage=7)
+
+### Młyn na licytację
+
+Jesienią 1929 roku właściciel młyna Artur Eggebrecht mógł stracić cały majątek. Dziewięć lat wcześniej był w zarządzie nowej kasy. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43) Zarządca upadłego banku z Człuchowa złożył wniosek o jego upadłość. 30 października sąd zabronił Eggebrechtowi sprzedawać i zastawiać cokolwiek. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YGIZWY7BLA2YL7TSSEMLJOPLMSZIAQTG?issuepage=20) Potem wniosek wycofano i 9 listopada zakaz zniesiono. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQU2F46OKHBTQP2QXJUDPYAJOKZFOFXF?issuepage=15)
+
+Została jeszcze licytacja. Sąd wyznaczył ją na 28 lutego 1930 roku, na dziesiątą rano. Pod młotek miało pójść gospodarstwo z młynem w Cierzniach, prawie 16 hektarów, i ponad 6 hektarów pastwiska i pola w [Rozworach](https://adamzorib.github.io/rozwory/). [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10) 10 lutego licytację odwołano, bo wierzyciel wycofał wniosek. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) Dlaczego, ogłoszenie nie mówi.
+
+![Młyn pod młotkiem](assets/u_mlyn1929.webp)
+
+Początek ogłoszenia o licytacji młyna w Cierzniach i ziemi w Rozworach, berlińska gazeta z 15 listopada 1929 roku. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10)
+
+W marcu 1937 roku sąd wykreślił z rejestru firmę „Friedrich Eggebrecht”, młyn i tartak w Cierzniach. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) Czy młyn przestał wtedy działać, nie wiemy.
 
 ### Siedemdziesiąt lat razem
 
 28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie. Dziesięć lat wcześniej mieli diamentowe gody. Pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/) pobłogosławił ich wtedy w domu. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RSSVOYIA74FVFR6RNJN6QFWYT5XNVO4Q?issuepage=7)
 
+O siedemdziesiątej rocznicy pisały też gazety na zachodzie Niemiec. Jedna nazwała Schewego właścicielem cegielni, młyna i majątku w pobliskim Buschkrug. On był w dziewięćdziesiątym drugim roku życia, ona w osiemdziesiątym ósmym. Życzenia przysłał też prezydent Niemiec Paul von Hindenburg. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) Gazeta z Dortmundu dodała, że napisał je własną ręką. Jubilaci mieli czternaścioro dzieci oraz 38 wnuków i prawnuków. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PN3RE4AK2CF5WX5HDUV7MLYCQ4BSWU7Q?issuepage=10)
+
 ![„70 lat po ślubie”](assets/siedemdziesiat-lat-1931.webp)
 
 Notatka z berlińskiego pisma „Ostland”. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up)
 
-Czy to ten sam Schewe, który w 1914 roku miał telefon, nie wiemy. Mógł to być on albo ktoś z rodziny.
+W 1914 roku telefon we wsi miał C. Schewe, właściciel majątku. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) To najpewniej ten sam Carl. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4)
 
 ### Droga na pierwszej stronie
 
@@ -392,13 +412,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
+**11 III 1920** — Statut nowej kasy oszczędności i pożyczek. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43)
+
 **16 VI 1920** — Batalion saperów pisze z Cierzni list gończy. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3)
 
 **II 1927** — Gazeta pisze o sto drugich urodzinach Johanna Londberga. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2)
 
 **1 V 1927** — 80 dzieci w szkole. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+**30 X 1929** — Sąd zabrania Arturowi Eggebrechtowi sprzedawać majątek. Po dziesięciu dniach znosi zakaz. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YGIZWY7BLA2YL7TSSEMLJOPLMSZIAQTG?issuepage=20) [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQU2F46OKHBTQP2QXJUDPYAJOKZFOFXF?issuepage=15)
+
+**10 II 1930** — Sąd odwołuje licytację młyna. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10)
+
 **28 XII 1930** — Siedemdziesiąta rocznica ślubu Schewów. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up)
+
+**18 III 1937** — Sąd wykreśla z rejestru firmę młyna i tartaku Eggebrechta. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28)
 
 **24 II 1945** — Wieś zajmuje Armia Czerwona. [37](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -951,6 +979,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [„Harburger Tageblatt”, 4 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2) · DE  
    S. 2: sto drugie urodziny Johanna Londberga — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 14 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3Z5BW3ETSUGVXVRU7C6TYDKY5UIEQR2T?issuepage=43) · DE  
+   S. 43, rejestr spółdzielni, Debrzno, 17 IV: kasa oszczędności i pożyczek w Cierzniach, statut z 11 III 1920. — Odczyt ze skanu · XII 2026
+
+117. [Vorwärts, 6 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OIUKXORXAKGBYWT4LSYBLWGLBTGIXSQC?issuepage=7) · DE  
+   S. 7: Johann Londberg, dawny pasterz, urodzony 3 II 1825 w Debrznie. — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 1 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YGIZWY7BLA2YL7TSSEMLJOPLMSZIAQTG?issuepage=20) · DE  
+   S. 20: 30 X 1929 sąd zakazuje Arturowi Eggebrechtowi zbywania majątku, wniosek zarządcy upadłego banku z Człuchowa. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 18 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FQU2F46OKHBTQP2QXJUDPYAJOKZFOFXF?issuepage=15) · DE  
+   S. 15: wniosek o upadłość Eggebrechta wycofany, zakaz zniesiony 9 XI 1929. — Odczyt ze skanu · XII 2026
+
+120. [Berliner Börsen-Zeitung, 15 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10) · DE  
+   S. 10: licytacja młyna w Cierzniach wyznaczona na 28 II 1930, opis działek. — Odczyt ze skanu · XII 2026
+
+121. [Berliner Börsen-Zeitung, 14 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) · DE  
+   S. 10: postanowienie z 10 II 1930, licytacja odwołana, bo wierzyciel wycofał wniosek. — Odczyt ze skanu · XII 2026
+
+122. [Dortmunder Zeitung, 12 I 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PN3RE4AK2CF5WX5HDUV7MLYCQ4BSWU7Q?issuepage=10) · DE  
+   S. 10: siedemdziesiąta rocznica ślubu w Peterswalde, powiat Człuchów, bez nazwisk. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Bünder Tageblatt, 5 I 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3DHXDDSN6DG5P5REQTGSREUI4XCOA624?issuepage=4) · DE  
+   S. 4, wiadomość z Piły: 70 lat małżeństwa Schewów z Buschkrug, życzenia od Hindenburga. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 25 III 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WKDSYCXZNGVLQNHUDPE2XQD3BQPFAKFF?issuepage=28) · DE  
+   S. 28, rejestr handlowy, Debrzno, 18 III: firma „Friedrich Eggebrecht, Mahl- und Schneidemühle Peterswalde” wygasła. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
