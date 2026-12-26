@@ -156,6 +156,18 @@ Cztery lata później opisano strugę, która poruszała tutejszy młyn. Jesieni
 
 W Cierzniach stacjonował żandarm Klein. Gazeta z marca 1890 roku wymienia go dwa razy wśród ludzi nagrodzonych przez niemieckie towarzystwo ochrony łowiectwa. Dostał 36 i 6 marek. Kilku leśników nagrodzono zamiast pieniędzy myśliwskim nożem, a jednego lornetką. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531) Za co były nagrody, gazeta nie wyjaśnia. Pewnie za łapanie kłusowników.
 
+### Maszyna do ziemniaków
+
+W październiku 1891 roku gazeta z Grudziądza napisała o maszynie z Cierzni. Fr. Bathke, właściciel majątku, zbudował kopaczkę do ziemniaków. Patent był już zgłoszony. Z dwoma końmi można było wykopać do pięciu mórg dziennie, czyli trochę ponad hektar. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_237_245813/page/n1)
+
+Pod koniec zbiorów próbowano jej przez kilka dni na dwóch polach: u pana Schmidta w Cierzniach i u pana Holtza w [Skowarnkach](https://adamzorib.github.io/skowarnki/#kopaczka1891). Pole Schmidta było mokre i tak zarośnięte, że przypominało łąkę. Maszyna i tak dobrze wyrzucała ziemniaki na wierzch. Zbierało je od sześciorga do ośmiorga dzieci ze szkoły, do naczyń z przeciętych beczek po śledziach. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+
+![„Kartoffelerntemaschine”](assets/u_kopaczka1891.webp)
+
+Po polsku: maszyna do zbioru ziemniaków. Początek listu o próbach w Cierzniach i w Skowarnkach. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+
+Kilku gospodarzy zamówiło maszyny na następną jesień. Bathke chciał je wyrabiać masowo i sprzedawać po 100 do 125 marek. Opisał to gazecie jeden z uczestników prób, więc mógł trochę chwalić. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Czy patent przyznano i ile maszyn powstało, nie wiemy. Możliwe, że to ten sam Bathke, który w 1873 roku trzymał nóż za plecami. Mógł to być też ktoś z jego rodziny.
+
 ### Ogień w żniwa
 
 15 lipca 1896 roku około szóstej po południu prawie cała wieś była w polu. Trwały żniwa i susza, a domy kryto słomą. Dzieci bawiły się zapałkami. Spłonęło osiem gospodarstw. Zginęło troje dzieci. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
@@ -168,7 +180,7 @@ Pierwsi ratowali obcy. Haase, nauczyciel z Berlina, i Düran, budowniczy z Cz
 
 ### Rybie głowy pod stołem
 
-W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. Wedell od dwóch lat miał państwowe odznaczenie. [94](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) W pobliskim Schönwerder, dziś [Skowarnkach](https://adamzorib.github.io/skowarnki/), uczył wtedy Robert Krause. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
+W 1887 roku 130 dzieci uczyli tu Bodo Wedell, który miał 71 lat, i Eugen Schmeling, młodszy od niego o 48 lat. Wedell od dwóch lat miał państwowe odznaczenie. [94](https://www.digitale-sammlungen.de/de/view/bsb11681882?page=252) W pobliskim Schönwerder, dziś Skowarnkach, uczył wtedy Robert Krause. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej on przeniósł się potem do Cierzni.
 
 Nauczyciel Krause w 1891 roku liczył w Cierzniach burze dla urzędu pogodowego. [30](https://www.digitale-sammlungen.de/de/view/bsb11521872?page=48) Pytał też ludzi o dawne zwyczaje. W 1904 roku wydał o nich książkę. [60](https://archive.org/details/pbc.gda.pl.Od_17240_8_1913_79783) Dwa zwyczaje na pewno zapisał w Cierzniach. Na weselu rzucano pod stół rybie ości i głowy, żeby młodzi mieli dużo dzieci. A gdy we wsi leżał zmarły, noworodka trzeba było ochrzcić od razu. Inaczej mógł pójść za nim do grobu. [61](https://archive.org/details/dlibra.bibliotekaelblaska.pl.28345.85617957) Na książkę Krausego powołał się nawet James Frazer, autor słynnej „Złotej gałęzi”. [62](https://archive.org/details/goldenboughstudy07fraz)
 
@@ -332,6 +344,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1890** — Dwie nagrody dla żandarma Kleina. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.062.9087531)
 
+**X 1891** — Gazeta pisze o maszynie Bathkego do kopania ziemniaków. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_237_245813/page/n1)
+
 **1895** — 761 mieszkańców, najwięcej w dziejach. [31](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174)
 
 **15 VII 1896** — Płonie osiem gospodarstw. [32](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_168_257731)
@@ -422,6 +436,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Bathke, Mathews, Kannenberg i Doepke** — brali udział w losowaniu z nożem w 1873 roku
 
 **Karoline Gohr** — wdowa, zginęła w 1888 roku
+
+**Fr. Bathke** — właściciel majątku, zbudował maszynę do ziemniaków w 1891 roku
 
 **Haase** — nauczyciel z Berlina, wyniósł dziecko z ognia
 
@@ -847,6 +863,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 153 wpisy z miejscem Peterswalde, Kreis Schlochau, 122 różne nazwiska z imieniem, 25 ze słowem „tot”. Także z przekręconą nazwą, na przykład Peterwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+102. [„Der Gesellige”, Grudziądz, nr 237, 10 października 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_237_245813/page/n1) · DE  
+   Wiadomość z 9 października: Fr. Bathke, właściciel majątku w Peterswalde, zbudował maszynę do kopania ziemniaków. Patent zgłoszony. — Odczyt ze skanu · XII 2026
+
+103. [„Der Gesellige”, Grudziądz, nr 269, 17 listopada 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) · DE  
+   List jednego z gospodarzy: próby maszyny Bathkego u Schmidta w Peterswalde i u Holtza w Schönwerder. Dalszy ciąg na następnej stronie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
