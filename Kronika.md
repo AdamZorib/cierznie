@@ -110,6 +110,10 @@ Za przejazd szosą płacono. 15 lipca 1839 roku w punkcie, gdzie zbierano opł
 
 August Moritz Reuter trzymał w Cierzniach konie pocztowe. W 1849 roku został posłem do pruskiego parlamentu i zamieszkał w Berlinie. [22](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=46) [23](https://www.digitale-sammlungen.de/de/view/bsb10794944?page=321) Dwa lata wcześniej godził we wsi zwaśnionych sąsiadów jako urzędowy rozjemca. [21](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=206)
 
+Umarł w drodze z Berlina do domu. Gazeta podała to 25 stycznia 1851 roku. Nadal był posłem, więc w okręgu trzeba było wybierać na nowo. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MDEIBMGN7U7U56CWP6DD5CUTFWLXOB?issuepage=2)
+
+We wrześniu 1867 roku majątek w Cierzniach był na sprzedaż. Miał 1700 mórg, tysiąc owiec i stację pocztową z ośmioma końmi. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJGEZS4ULIEBQW5FLK6VJ5VJDEHO4CP2?issuepage=7)
+
 ### Wieś rośnie
 
 W grudniu 1867 roku wieś miała 754 mieszkańców, ponad dwa razy więcej niż w 1823 roku. Cztery lata później było ich 729, w 90 domach. [73](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) Na miejscu były szkoła i poczta. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n225/mode/1up) Mówiono po dolnoniemiecku. [26](https://www.digitale-sammlungen.de/de/view/bsb11365825?page=96)
@@ -218,6 +222,16 @@ Centrala w Cierzniach. Prawie wszystkie numery są z sąsiednich wsi. [35](htt
 
 W 1927 roku do szkoły chodziło 80 dzieci, równo tylu chłopców, co dziewczynek. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
+### List z Syberii
+
+Krawiec Knuth z Cierzni miał na wojnie dwóch synów, Franza i Bernharda. O Franzu lista strat podała, że jest ranny. Od Bernharda nie było żadnej wiadomości. Jesienią 1914 roku przyszedł list. Bernhard napisał go w Barnaule na Syberii. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5) Gazeta uznała to za dowód, że Rosjanie wywożą jeńców aż tam. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5)
+
+![Niemieccy jeńcy na Syberii](assets/u_knuth1914.webp)
+
+Gazeta z Berlina opowiada o liście Bernharda Knutha z Barnaułu. Peterswalde to Cierznie. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5)
+
+26 sierpnia obaj bracia trafili do rosyjskiej niewoli. Pięć dni później ich rozdzielono. Franza zabrano do szpitala, a Bernharda powieziono dalej na wschód. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5) Czy wrócili do domu, nie wiemy.
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 153 wpisy z miejscem Peterswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Peterwalde. To 122 osoby, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 25 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
@@ -226,9 +240,17 @@ Na listach z 1914 roku: Karl Kromerey. Z 1915 roku: August Westphal, Adolf S
 
 Karl Erdmann był na listach trzy razy. W styczniu 1917 i w styczniu 1918 roku był ranny. W lipcu 1918 roku podano, że nie żyje. [101](https://doi.org/10.5281/zenodo.18330751) Czy to wciąż ten sam człowiek, nie wiemy. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
+### Batalion saperów
+
+W czerwcu 1920 roku w Cierzniach stał 9. batalion saperów niemieckiego wojska. Kilka tygodni wcześniej pisał jeszcze z [Uniechowa](https://adamzorib.github.io/uniechow/#saperzy1920). 16 czerwca wysłał do gazety w Harburgu, nad Łabą, list gończy za żołnierzem, który uciekł. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) Miał osiemnaście lat. Czy go znaleziono, nie wiemy.
+
+### Sto dwa lata
+
+W lutym 1927 roku gazeta z Harburga napisała o Johannie Londbergu z Cierzni. Żył z renty i skończył właśnie 102 lata. Był w dobrej formie. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2) Jeśli gazeta się nie myliła, urodził się około 1825 roku.
+
 ### Siedemdziesiąt lat razem
 
-28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie.
+28 grudnia 1930 roku Carl i Berta Schewe z Cierzni obchodzili siedemdziesiątą rocznicę ślubu. Premier Prus przysłał im życzenia i podarunek. [89](https://archive.org/details/dlibra.bibliotekaelblaska.pl.01.10883646/page/n13/mode/1up) Pobrali się więc w 1860 roku, jeszcze zanim powstało cesarstwo niemieckie. Dziesięć lat wcześniej mieli diamentowe gody. Pastor Müller z [Lędyczka](https://adamzorib.github.io/ledyczek/) pobłogosławił ich wtedy w domu. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RSSVOYIA74FVFR6RNJN6QFWYT5XNVO4Q?issuepage=7)
 
 ![„70 lat po ślubie”](assets/siedemdziesiat-lat-1931.webp)
 
@@ -342,6 +364,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1849** — Reuter zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10517733?page=46)
 
+**I 1851** — Gazeta donosi o śmierci posła Reutera. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MDEIBMGN7U7U56CWP6DD5CUTFWLXOB?issuepage=2)
+
+**IX 1867** — Majątek ze stacją pocztową jest na sprzedaż. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJGEZS4ULIEBQW5FLK6VJ5VJDEHO4CP2?issuepage=7)
+
 **28 X 1873** — Losowanie z nożem w wyborach. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
 
 **zima 1876/77** — Umierająca kobieta jedzie do Chrząstowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
@@ -362,7 +388,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914** — Centrala z piętnastoma numerami. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
+**X 1914** — Gazeta pisze o liście Bernharda Knutha z Syberii. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5)
+
 **1914–1919** — Listy strat z wojny. Przy 25 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+**16 VI 1920** — Batalion saperów pisze z Cierzni list gończy. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3)
+
+**II 1927** — Gazeta pisze o sto drugich urodzinach Johanna Londberga. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2)
 
 **1 V 1927** — 80 dzieci w szkole. [63](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -450,6 +482,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Karoline Gohr** — wdowa, zginęła w 1888 roku
 
 **Fr. Bathke** — właściciel majątku, zbudował maszynę do ziemniaków w 1891 roku
+
+**Franz i Bernhard Knuth** — synowie krawca, jeńcy w Rosji w 1914 roku
 
 **Haase** — nauczyciel z Berlina, wyniósł dziecko z ognia
 
@@ -899,6 +933,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [Dziennik Bałtycki, wydanie człuchowskie, 7 XI 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82584) · PL  
    Pole w Cierzniach stoi puste. Oddano zjazd z drogi krajowej nr 22 za 360 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [„Berlinische Nachrichten”, 25 I 1851](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V2MDEIBMGN7U7U56CWP6DD5CUTFWLXOB?issuepage=2) · DE  
+   S. 2: śmierć posła Reutera w podróży — Odczyt ze skanu · XII 2026
+
+111. [„Berlinische Nachrichten”, 8 IX 1867](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BJGEZS4ULIEBQW5FLK6VJ5VJDEHO4CP2?issuepage=7) · DE  
+   S. 7: ogłoszenie o sprzedaży majątku Peterswalde — Odczyt ze skanu · XII 2026
+
+112. [„Berliner Tageblatt”, 31 X 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JBFEMTJ2KDBYLJCNHGUX66WJQ6L6Z7P5?issuepage=5) · DE  
+   S. 5: „Niemieccy jeńcy na Syberii”, przedruk z gazety z Królewca — Odczyt ze skanu · XII 2026
+
+113. [„Harburger Anzeigen und Nachrichten”, 21 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) · DE  
+   S. 3: list gończy, Peterswalde, 16 czerwca 1920 — Odczyt ze skanu · XII 2026
+
+114. [„Deutsche Tageszeitung”, 31 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RSSVOYIA74FVFR6RNJN6QFWYT5XNVO4Q?issuepage=7) · DE  
+   S. 7: diamentowe gody Schewów — Odczyt ze skanu · XII 2026
+
+115. [„Harburger Tageblatt”, 4 II 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S6GLUTYDAH2PTGAXBFIHC4OH7P4AMY6U?issuepage=2) · DE  
+   S. 2: sto drugie urodziny Johanna Londberga — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
