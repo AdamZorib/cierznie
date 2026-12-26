@@ -18,7 +18,7 @@ Piotrowi wolno było też łowić ryby w jeziorze Gadzin, ale tylko małą siec
 
 ### Pisarzowi zabrakło miejsca
 
-Między 1413 a 1415 rokiem komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał i musiał utuczyć dla zamku dwa wieprze. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, [Rozwory](https://adamzorib.github.io/rozwory/) i [Prusinowo](https://adamzorib.github.io/prusinowo/). [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Między 1413 a 1415 rokiem komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał i musiał utuczyć dla zamku dwa wieprze. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, Rozwory i Prusinowo. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Skąd ta niepewna data? Zamek prowadził księgę z odpisami przywilejów. Młynarz dostał nowy, więc pisarz zeskrobał stary i w jego miejsce wpisał nowy. Nie zmieścił się. Tekst urywa się w połowie listy świadków, na słowach „her Petir”, pan Piotr. Data byłaby niżej. Wydawca obliczył, że to lata 1413–1415. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -179,6 +179,10 @@ Jesienią 1898 roku Cierznie były na liście miejscowości, przez które miał
 ### Wino na weselu
 
 Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Antysemici rozpuścili fałszywą plotkę, że zrobili to Żydzi, bo potrzebowali krwi. Na początku maja w Cierzniach odbywało się wesele u żydowskiego handlarza Lewinskiego. Ludzie zobaczyli, że goście piją wino. Kilku zapytało, czy to krew Wintera. Gazeta pisze, że „ze strony żydowskiej miały paść złe słowa”. Potem na dom poleciały kamienie. Napastnicy włamali się do sklepu i niszczyli, co wpadło im w ręce. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_104_260201) Mordercy Wintera nigdy nie znaleziono.
+
+### Koniec wspólnej kasy
+
+Cierznie, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Rozwory](https://adamzorib.github.io/rozwory/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
 ### Kto zatrzymuje wodę
 
@@ -822,6 +826,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [„Der Gesellige”, Grudziądz, nr 148, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_148_245715/page/n4) · DE  
    Wiadomość o nowym urzędniku stanu cywilnego — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 271, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 16 listopada: koniec wspólnej kasy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
