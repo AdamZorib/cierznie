@@ -220,9 +220,13 @@ Wiosną 1900 roku w Chojnicach zamordowano gimnazjalistę Ernsta Wintera. Anty
 
 Kapitan nie chciał go karać. Rozumiał, że Bahr był wzburzony. Ale jego dywizja oddała sprawę do sądu. 18 marca 1901 roku sąd w Chojnicach skazał Bahra na 30 marek grzywny, a drugi zarzut umorzył. Prokurator żądał sześciu tygodni więzienia. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_067_163639/page/n1) Co się stało żonie Bahra, gazeta nie napisała.
 
-### Koniec wspólnej kasy
+### Wspólna kasa
 
-Cierznie, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Rozwory](https://adamzorib.github.io/rozwory/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+Cierznie, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Rozwory](https://adamzorib.github.io/rozwory/) miały wspólną kasę pożyczkową. Założono ją właśnie w Cierzniach, 14 listopada 1883 roku. Siedzibę miała jednak w Prusinowie. Z Cierzni był w zarządzie gospodarz Kannenberg. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) Pod koniec 1887 roku na czele kasy stanął nauczyciel Wedell. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) Dwa lata później już nie żył. Jego miejsce zajął Mathews z Cierzni. [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EVGUPTZQYTL7DT43NVKGLZY7NZYEBMPO?issuepage=18) W listopadzie 1900 roku członkowie postanowili kasę rozwiązać. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Jej sprawy mieli zamknąć Louis Eichholz z Cierzni i Carl Wittmann z Rozworów. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) Dlaczego, nie wiemy.
+
+![Koniec wspólnej kasy](assets/u_kasacierznie1900.webp)
+
+Kasa Prusinowa, Rozworów i Cierzni przestaje działać. Jej sprawy zamkną Carl Wittmann i Louis Eichholz. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27)
 
 ### Kto zatrzymuje wodę
 
@@ -429,6 +433,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **zima 1876/77** — Umierająca kobieta jedzie do Chrząstowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
 **4 IX 1882** — Termin składania ofert na budowę szosy z Czarnego do Buschkrugu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/27OTJHLRPBQ3FKOUIXOQBV75XLZMUQAV?issuepage=15)
+
+**14 XI 1883** — Na zebraniu w Cierzniach powstaje kasa pożyczkowa trzech wsi. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14)
 
 **12 VIII 1887** — Przyjeżdża botanik Caspary. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
@@ -1084,6 +1090,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Berliner Börsen-Zeitung, 30 VIII 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/27OTJHLRPBQ3FKOUIXOQBV75XLZMUQAV?issuepage=15) · DE  
    S. 15: przetarg na budowę szosy z Czarnego do Buschkrugu. — Odczyt ze skanu · XII 2026
+
+135. [Deutscher Reichsanzeiger, 12 XII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) · DE  
+   S. 14: wpis kasy pożyczkowej dla Prusinowa, Cierzni i Rozworów, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger, 18 I 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XZQ36YJ3VAS76VWN4GFK35BMZBXNUOH3?issuepage=18) · DE  
+   S. 18: nauczyciel Wedell zostaje przewodniczącym kasy, wpis z 30 XII 1887. — Odczyt ze skanu · XII 2026
+
+137. [Deutscher Reichsanzeiger, 13 I 1890](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EVGUPTZQYTL7DT43NVKGLZY7NZYEBMPO?issuepage=18) · DE  
+   S. 18: na miejsce zmarłego Wedella wchodzi Mathews z Cierzni, wpis z 23 XII 1889. — Odczyt ze skanu · XII 2026
+
+138. [Deutscher Reichsanzeiger, 12 XI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) · DE  
+   S. 27, rejestr spółdzielni sądu w Debrznie, 6 XI 1900: sprawy rozwiązanej kasy zamykają Carl Wittmann z Rozworów i Louis Eichholz z Cierzni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
