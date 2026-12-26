@@ -98,6 +98,8 @@ Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [96](https://w
 
 20 kwietnia 1827 roku był pożar w Przezmarku, po niemiecku Pr. Mark. Pocztowcy z wielu miast zebrali pieniądze dla pogorzelców. Köntzer, który prowadził pocztę w Peterswalde, najpewniej w Cierzniach, dał talara. Na liście stoi między ludźmi z Chojnic i z Człuchowa. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/V27GMJS566WRNCRTMPZDFUMW6UOMAW6M?issuepage=9)
 
+W 1857 roku pocztę w Peterswalde, znów najpewniej w Cierzniach, objął Hauchwitz. Wcześniej był tam pomocnikiem. [151](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345)
+
 ### Generał, dwa powozy i zła gospoda
 
 W maju 1830 roku nocował tu generał Gregor von Berg z rosyjskiej armii. Jechał z Estonii do Karlsbadu z żoną, dziećmi, pokojówką, kamerdynerem i służącym. Mieli dwa powozy. We wspomnieniach chwalił pruskie konie i „piękną szosę”. Narzekał za to na noclegi. Podróżny trafia zwykle do złej gospody i dostaje marny poczęstunek. [16](https://www.digitale-sammlungen.de/de/view/bsb10983504?page=389) Czy myślał właśnie o Cierzniach, nie napisał.
@@ -1186,6 +1188,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
    S. 2: „Uratowali dzika ze studzienki”. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [Amtsblatt der Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) · DE  
+   S. 267: Hauchwitz, pomocnik pocztowy w Peterswalde, dostaje zarząd tamtejszej poczty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
