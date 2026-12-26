@@ -404,6 +404,12 @@ W sierpniu 2006 roku gazeta opisała ogródek przed jednym z domów w Cierzn
 
 Przy ogródku zatrzymywali się głównie Niemcy, trzy albo cztery razy dziennie. Robili sobie zdjęcia, najczęściej przy bocianach. Gospodarz chwalił swoje figurki. „Te nie wołają jeść”, mówił. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
+### Locha w studzience
+
+W poniedziałek 12 lipca 2010 roku przy drodze z Debrzna do Cierzni, w Grzymisławiu, locha wpadła do studzienki kanalizacyjnej. Locha to samica dzika. Studzienka nie była zabezpieczona. Sołtys Grzymisławia zawiadomił koło łowieckie „Orzeł” i przyjechało pięciu myśliwych. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+Najpierw próbowali wyciągnąć ją linami, ale była za ciężka. Wrzucili więc do dołu pęki słomy, żeby mogła wyjść sama. Wyszła i od razu ruszyła na myśliwych, którzy stali na przyczepce. W blasze zostało wgniecenie. Kiedy odcięli linę, odeszła w rzepak. Całość trwała dwie godziny. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
 ### Dziś
 
 W 2021 roku w Cierzniach mieszkało 190 osób. [2](https://www.polskawliczbach.pl/wies_Cierznie_pomorskie) Kościół w kratę stoi pośrodku wsi, obok drewnianej dzwonnicy. Odpust jest 29 czerwca, w dzień świętych Piotra i Pawła. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Piotr jest więc tutaj nadal.
@@ -549,6 +555,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 2007** — Wieniec z Cierzni wygrywa na dożynkach gminy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82261)
 
 **XII 2009** — Gazeta o planie wiatraków koło Cierzni, Strzeczony i Słupi. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
+**12 VII 2010** — Myśliwi ratują lochę ze studzienki. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 ## Liczby, nazwy, osoby
 
@@ -1173,6 +1181,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
    S. 8: „Zoo w ogrodzie. Pierwsza była koza”. — Tekst rozpoznany maszynowo · XII 2026
+
+150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
+   S. 2: „Uratowali dzika ze studzienki”. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
