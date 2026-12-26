@@ -158,6 +158,10 @@ Zapytano ją, po co taka ciężka droga. Odpowiedziała, że bez sakramentów um
 
 Wiadomość w bawarskiej gazecie. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
+### Piętnaście kilometrów szosy
+
+Latem 1882 roku powiat szukał firmy, która zbuduje szosę z [Czarnego](https://adamzorib.github.io/czarne/miasto/) do Buschkrugu. Tak nazywała się karczma nad strugą koło Cierzni. Droga miała mieć 15 185 metrów. Prace wyceniono na ponad 133 tysiące marek. Oferty przyjmowano do poniedziałku 4 września, do jedenastej rano. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/27OTJHLRPBQ3FKOUIXOQBV75XLZMUQAV?issuepage=15) Kto wygrał i kiedy skończono, nie wiemy.
+
 ### Białe grzybienie
 
 12 sierpnia 1887 roku przyjechał do wsi botanik Robert Caspary. Przez następne dni chodził stąd nad okoliczne jeziora. W stawie przy młynie znalazł grzybienie białe, zwane też liliami wodnymi. A na murze przy kościele paprotkę. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
@@ -423,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **28 X 1873** — Losowanie z nożem w wyborach. [85](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=842)
 
 **zima 1876/77** — Umierająca kobieta jedzie do Chrząstowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
+
+**4 IX 1882** — Termin składania ofert na budowę szosy z Czarnego do Buschkrugu. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/27OTJHLRPBQ3FKOUIXOQBV75XLZMUQAV?issuepage=15)
 
 **12 VIII 1887** — Przyjeżdża botanik Caspary. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
@@ -1075,6 +1081,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Deutscher Reichsanzeiger, 4 XII 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CFROAM7G265HBPM5Y4LARLZZ5LZGZDFK?issuepage=31) · DE  
    S. 31: sąd w Debrznie wpisuje cegielnię Carla Schewego. — Odczyt ze skanu · XII 2026
+
+134. [Berliner Börsen-Zeitung, 30 VIII 1882](https://www.deutsche-digitale-bibliothek.de/newspaper/item/27OTJHLRPBQ3FKOUIXOQBV75XLZMUQAV?issuepage=15) · DE  
+   S. 15: przetarg na budowę szosy z Czarnego do Buschkrugu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
