@@ -10,17 +10,25 @@ Cierznie leżą przy szosie nr 22. Kiedyś była to wielka droga z Berlina do K
 
 20 czerwca 1351 roku krzyżacki komtur z [Człuchowa](https://adamzorib.github.io/czluchow/) dał „uczciwemu sołtysowi Piotrowi” 71 [łanów](https://adamzorib.github.io/czarne/slownik.html#lan). Miał sprowadzić ludzi i założyć wieś. Cztery łany dostał ksiądz, siedem Piotr. Osadnicy przez dziesięć lat nie płacili nic. Potem musieli co roku oddawać z każdego łanu zboże i dwie kury, a przez trzy dni pracować przy sianie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-35)
+
 ![„In Petirswald”](assets/przywilej1351.webp)
 
 Koniec przywileju dla sołtysa Piotra w druku z 1921 roku. W pierwszych wierszach jest jego imię i 71 łanów, w środku jezioro Gadzin. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Piotrowi wolno było też łowić ryby w jeziorze Gadzin, ale tylko małą siecią i na własny stół. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Na mapie z 1935 roku na północny zachód od wsi leży Garzer See. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Nazwa brzmi podobnie. Czy to to samo jezioro, nie wiemy. Wydawca dokumentu szukał go po drugiej stronie wsi. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Piotrowi wolno było też łowić ryby w jeziorze Gadzin, ale tylko małym sprzętem i na własny stół. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Na mapie z 1935 roku na północny zachód od wsi leży Garzer See. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Nazwa brzmi podobnie. Czy to to samo jezioro, nie wiemy.
 
 ### Pisarzowi zabrakło miejsca
 
-Między 1413 a 1415 rokiem komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał i musiał utuczyć dla zamku dwa wieprze. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, Rozwory i Prusinowo. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1414 albo 1415 roku komtur dał młyn Clausowi Rogkenbauchowi. Młynarz płacił pięć marek co kwartał. Co roku tuczył też dla zamku dwie świnie, które dostawał od komtura. Gdyby woda przerwała groblę, zamek miał mu pomóc. Mleć przyjeżdżały tu trzy wsie: Cierznie, Rozwory i Prusinowo. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Skąd ta niepewna data? Zamek prowadził księgę z odpisami przywilejów. Młynarz dostał nowy, więc pisarz zeskrobał stary i w jego miejsce wpisał nowy. Nie zmieścił się. Tekst urywa się w połowie listy świadków, na słowach „her Petir”, pan Piotr. Data byłaby niżej. Wydawca obliczył, że to lata 1413–1415. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-170)
+
+Skąd ta niepewna data? Zamek prowadził księgę z odpisami przywilejów. Młynarz dostał nowy, więc pisarz zeskrobał stary i w jego miejsce wpisał nowy. Nie zmieścił się. Tekst urywa się w połowie listy świadków, na słowach „her Petir”, pan Piotr. Data byłaby niżej. Wydawca obliczył, że to lata 1413–1415. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Dokument wspomina jednak wielkiego mistrza Michała Küchmeistra, a on rządził dopiero od stycznia 1414 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Syn sołtysa i barcie
+
+W lipcu 1451 roku komtur z Człuchowa pisał do wielkiego mistrza o synu sołtysa z Cierzni. Był on mieszczaninem w Debrznie. Sprawa dotyczyła borów i barci, czyli drzew z dzikimi pszczołami, w Prusinowie i Rozworach. [153](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI) Imienia sołtysa ani jego syna [opis listu w katalogu archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-10817) nie podaje. Nie mówi też, jak to się skończyło.
 
 ## 1454–1772 · O ziemię trzeba się upomnieć
 
@@ -178,7 +186,7 @@ W 1887 roku 130 dzieci uczyli w Cierzniach Bodo Wedell, który miał 71 lat, 
 
 Karoline Gohr miała około sześćdziesięciu lat i mieszkała u zięcia. Musiał ją utrzymywać i płacić jej 80 marek rocznie. Były o to kłótnie i procesy. Bała się go tak bardzo, że nocowała u innej kobiety. Pod koniec lutego 1888 roku rano poszła wydoić krowę i nikt jej już nie zobaczył. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571) [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497)
 
-Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie dał za wygraną. Przez krewnych dotarł aż do ministra w Berlinie. Ten przysłał jednego z najlepszych komisarzy, a on po niecałej dobie aresztował zięcia. [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497) Zięć przyznał się do morderstwa. Sąd w Chojnicach skazał go na śmierć, a jego żonę na trzy lata ciężkiego więzienia. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) [58](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_147_153725/page/n1/mode/1up)
+Miejscowa policja nic nie znalazła. Jej jedyny syn mieszkał w Pile i nie dał za wygraną. Przez krewnych dotarł aż do ministra w Berlinie. Ten przysłał jednego z najlepszych komisarzy, a on po niecałej dobie aresztował zięcia. [29](https://www.digitale-sammlungen.de/de/view/bsb11457796?page=497) Zięć przyznał się do morderstwa. Sąd w Chojnicach skazał go na śmierć, a jego żonę na trzy lata ciężkiego więzienia. [57](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) [58](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_147_153725/page/n1/mode/1up) W grudniu 1888 roku gazeta podała, że król darował mu życie. Karę śmierci zamienił na dożywotnie ciężkie więzienie. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_292_154018/page/n1)
 
 ### Nawóz na spółkę
 
@@ -428,7 +436,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **20 VI 1351** — Sołtys Piotr dostaje 71 łanów. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**ok. 1413** — Przywilej młyna urywa się w pół zdania. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**między I 1414 a VII 1415** — Przywilej młyna urywa się w pół zdania. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**14 VII 1451** — Komtur pisze o synu sołtysa i o barciach. [153](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI)
 
 **25 XI 1521** — Młynarz Golnik odzyskuje swoje prawa. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -481,6 +491,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 VIII 1887** — Przyjeżdża botanik Caspary. [28](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 **II 1888** — Znika wdowa Gohr. [56](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_064_153571)
+
+**XII 1888** — Gazeta pisze, że król zamienił zięciowi wdowy Gohr karę śmierci na dożywocie. [152](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_292_154018/page/n1)
 
 **24 I 1889** — Rolnicy z Cierzni, Lędyczka i Prusinowa mają razem kupować nawozy. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
@@ -589,7 +601,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Piotr** — sołtys w 1351 roku
 
-**Claus Rogkenbauch** — młynarz około 1413 roku
+**Claus Rogkenbauch** — młynarz około 1414 roku
 
 **Clausch i Michał Golnikowie** — młynarze w 1521 i 1664 roku
 
@@ -719,7 +731,7 @@ Na mapie skrót Zgl. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25
 
 ### Młyn (Peterswalder Mühle)
 
-Stał tu już około 1413 roku. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Stał tu już około 1414 roku. [36](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Strumień (Haakenfließ)
 
@@ -752,7 +764,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 178–179: przywilej dla młynarza Clausa Rogkenbaucha, bez daty; wydawca umieszcza go między VII 1413 a 2 VII 1415. — Odczyt ze skanu · XII 2026
 
 5. [P. Panske, Handfesten der Komturei Schlochau, 1921, wstęp i indeks](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. XII: dlaczego przywilej młyna urywa się bez daty. Indeks: jezioro Gadzin na południowy wschód od Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
+   S. XII: dlaczego przywilej młyna urywa się bez daty. Indeks, s. 228: jezioro Gadzin koło Peterswalde. — Tekst rozpoznany maszynowo · XII 2026
 
 6. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 8](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
    S. 9: starosta Jan Zaremba odnawia przywilej młynarza Clauscha Golnika, 25 XI 1521. Pod tekstem zapis z lustracji 1664. — Odczyt ze skanu · XII 2026
@@ -1192,6 +1204,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 151. [Amtsblatt der Regierung zu Marienwerder, 1857](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=345) · DE  
    S. 267: Hauchwitz, pomocnik pocztowy w Peterswalde, dostaje zarząd tamtejszej poczty. — Odczyt ze skanu · XII 2026
 
+152. [„Thorner Presse”, nr 292, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_292_154018/page/n1) · DE  
+   S. 2, wiadomość z Chojnic z 9 grudnia: król zamienił karę śmierci na dożywotnie ciężkie więzienie. — Odczyt ze skanu · XII 2026
+
+153. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10817](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 14 VII 1451. Sprawa z synem sołtysa z Peterswalde, mieszczaninem z Debrzna, o bory i barcie w „Preußenwalde” i „Rosenfeld”. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Najstarsze dokumenty znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Rok noclegu poety wynika z dni tygodnia zapisanych w dzienniku. Skazanego za morderstwo z 1888 roku nie nazywamy. Gazety podawały trzy dni zbrodni: 27 stycznia, 24 lutego i 27 lutego. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Najstarsze dokumenty znamy z wydań drukowanych, nie z oryginałów. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Rok noclegu poety wynika z dni tygodnia zapisanych w dzienniku. Skazanego za morderstwo z 1888 roku nie nazywamy. Gazety podawały trzy dni zbrodni: 27 stycznia, 24 lutego i 27 lutego. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Cierzni, w: Ziemia Czarne, https://adamzorib.github.io/cierznie/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
