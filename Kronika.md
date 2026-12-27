@@ -372,7 +372,7 @@ W 1977 roku ukraińskie towarzystwo z Koszalina poprosiło, żeby dzieci mog�
 
 ### Zerwane telefony
 
-Jesienią 1981 roku wichura zerwała linie telefoniczne. Kto chciał zadzwonić z Cierzni, musiał łączyć się przez [Czarne](https://adamzorib.github.io/czarne/miasto/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
+2 listopada 1981 roku wichura zerwała linie telefoniczne. Kto chciał zadzwonić z Cierzni, musiał łączyć się przez [Czarne](https://adamzorib.github.io/czarne/miasto/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
 ### Rury i książki
 
@@ -544,7 +544,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 X 1977** — Odmowa lekcji ukraińskiego. [66](https://polona.pl/preview/2d2e5d82-b72a-46cb-b8d3-87606bc9559f)
 
-**XI 1981** — Wichura zrywa linie telefoniczne. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
+**2 XI 1981** — Wichura zrywa linie telefoniczne. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3622)
 
 **III 1985** — Budowa wodociągu. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3340)
 
